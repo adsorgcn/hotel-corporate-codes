@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 type: dataset
 title: "Hotel Corporate Codes: a source-linked corporate-rate code dataset"
-message: "Cite this dataset using the concept DOI below. For reproducibility, use the version DOI linked in the README."
-doi: "10.5281/zenodo.24061853"
+message: "Cite the reviewed dataset using the exact version DOI below."
+doi: "10.5281/zenodo.24061854"
 authors:
   - family-names: "Zhu"
     given-names: "Long Quan"

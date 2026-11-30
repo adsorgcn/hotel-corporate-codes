@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve, dirname, basename } from 'node:path';
-import { build, loadData, root, siteUrl, conceptDoi } from '../build.mjs';
+import { build, loadData, root, siteUrl } from '../build.mjs';
 import { selectRecords, pageRecords, normalize } from '../directory.mjs';
 
 test('search matches company, brand and complete string codes without losing leading zeroes', async () => {
@@ -32,7 +32,18 @@ test('built project site has all records, correct DOI identity and only working 
     assert.equal((html.match(/data-record="/g) || []).length, 295);
     assert.ok(html.includes(`rel="canonical" href="${siteUrl}"`));
     const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
-    assert.equal(schema.identifier.value, conceptDoi);
+    const reviewedDoi = '10.5281/zenodo.24061854';
+    assert.equal(schema.identifier.value, reviewedDoi);
+    assert.ok(html.includes(`name="citation_doi" content="${reviewedDoi}"`));
+    assert.equal(html.split(`href="https://doi.org/${reviewedDoi}"`).length - 1, 3);
+    assert.ok(!html.includes('10.5281/zenodo.24061853'));
+    assert.ok(html.includes('href="https://zenodo.org/records/24061854"'));
+    const metadata = JSON.parse(await readFile(join(output, 'build.json'), 'utf8'));
+    assert.equal(metadata.versionDoi, reviewedDoi);
+    assert.equal(metadata.conceptDoi, '10.5281/zenodo.24061853');
+    assert.equal(metadata.sourceCommit, result.sourceCommit);
+    assert.equal(metadata.hotelRecords, 290);
+    assert.equal(metadata.rentalRecords, 5);
     assert.equal(schema.citation.length, 5);
     assert.equal(schema.distribution.length, 11);
     assert.ok(schema.distribution.every(item => item.contentUrl.includes(result.sourceCommit)));
@@ -57,4 +68,15 @@ test('Pages workflow confines public deployment to main and has no release trigg
   assert.match(workflow, /if: github.event_name != 'pull_request' && github.ref == 'refs\/heads\/main'/);
   assert.equal((workflow.match(/uses: actions\/[\w-]+@[a-f0-9]{40}/g) || []).length, 5);
   assert.doesNotMatch(workflow, /ZENODO|secrets\./);
+});
+
+test('README and CFF recommend the reviewed dataset DOI', async () => {
+  const readme = await readFile(join(root, 'README.md'), 'utf8');
+  const citation = readme.split('## Cite this dataset')[1].split('\n## ')[0];
+  assert.match(citation, /1\.1\.0\+doi\.1/);
+  assert.match(citation, /doi = \{10\.5281\/zenodo\.24061854\}/);
+  assert.match(citation, /\[Data set\]\. Zenodo\. https:\/\/doi\.org\/10\.5281\/zenodo\.24061854/);
+  assert.doesNotMatch(citation, /24061853/);
+  const cff = await readFile(join(root, 'CITATION.cff'), 'utf8');
+  assert.match(cff, /^doi: "10\.5281\/zenodo\.24061854"$/m);
 });

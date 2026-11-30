@@ -595,13 +595,13 @@ npm run build:readme     # regenerate the tables above from data/
 
 ## Cite this dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24061853.svg)](https://doi.org/10.5281/zenodo.24061853)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24061854.svg)](https://doi.org/10.5281/zenodo.24061854)
 
-The concept DOI identifies this dataset across versions. The archived release is **1.1.0+doi.1**, with data files fixed at [commit 1a577d8](https://github.com/adsorgcn/hotel-corporate-codes/tree/1a577d8f2df5fe8d65a7d22e861e34aa8083c767). For reproducibility, use the [version DOI 10.5281/zenodo.24061854](https://doi.org/10.5281/zenodo.24061854) and download the archive from [Zenodo](https://zenodo.org/records/24061854).
+The recommended citation points to the reviewed dataset archive, release **1.1.0+doi.1**, with data files fixed at [commit 1a577d8](https://github.com/adsorgcn/hotel-corporate-codes/tree/1a577d8f2df5fe8d65a7d22e861e34aa8083c767). For reproducibility, use the [version DOI 10.5281/zenodo.24061854](https://doi.org/10.5281/zenodo.24061854) and download the archive from [Zenodo](https://zenodo.org/records/24061854).
 
 **APA**
 
-Zhu, L. Q. (2026). *Hotel Corporate Codes: a source-linked corporate-rate code dataset* (1.1.0+doi.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24061853
+Zhu, L. Q. (2026). *Hotel Corporate Codes: a source-linked corporate-rate code dataset* (1.1.0+doi.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24061854
 
 **BibTeX**
 
@@ -612,8 +612,8 @@ Zhu, L. Q. (2026). *Hotel Corporate Codes: a source-linked corporate-rate code d
   year = {2026},
   version = {1.1.0+doi.1},
   publisher = {Zenodo},
-  doi = {10.5281/zenodo.24061853},
-  url = {https://doi.org/10.5281/zenodo.24061853}
+  doi = {10.5281/zenodo.24061854},
+  url = {https://doi.org/10.5281/zenodo.24061854}
 }
 ```
 
