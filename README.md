@@ -2,24 +2,43 @@
   <a href="https://hotelcorporatecodes.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-      <img src="assets/hero-light.svg" alt="Hotel Corporate Codes — 290 corporate rate codes across 10 hotel groups, source-linked and machine-readable" width="100%">
+      <img src="assets/hero-light.svg" alt="Hotel Corporate Codes: 290 corporate rate codes across 10 hotel groups, source-linked and machine-readable" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
+  <a href="https://hotelcorporatecodes.com"><img alt="live site" src="https://img.shields.io/badge/Live_Site-hotelcorporatecodes.com-12466E?style=flat-square&labelColor=0B1F33"></a>
   <a href="https://www.npmjs.com/package/@adsorgcn/hotel-corporate-codes"><img alt="npm version" src="https://img.shields.io/npm/v/%40adsorgcn%2Fhotel-corporate-codes?style=flat-square&color=12466E&labelColor=0B1F33"></a>
+  <a href="https://doi.org/10.5281/zenodo.24061854"><img alt="Zenodo DOI" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24061854-2E8B57?style=flat-square&labelColor=0B1F33"></a>
+  <a href="https://hotelcorporatecodes.com/.well-known/mcp.json"><img alt="MCP server" src="https://img.shields.io/badge/MCP-hotelcorporatecodes.com%2Fmcp-F0B657?style=flat-square&labelColor=0B1F33"></a>
   <a href="https://github.com/adsorgcn/hotel-corporate-codes/releases"><img alt="data releases" src="https://img.shields.io/github/v/tag/adsorgcn/hotel-corporate-codes?filter=data-*&label=data%20release&style=flat-square&color=F0B657&labelColor=0B1F33"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/adsorgcn/hotel-corporate-codes?style=flat-square&color=12466E&labelColor=0B1F33"></a>
-  <a href="https://hotelcorporatecodes.com"><img alt="live site" src="https://img.shields.io/badge/live%20site-hotelcorporatecodes.com-12466E?style=flat-square&labelColor=0B1F33"></a>
   <a href="https://www.youtube.com/@hotelcorporatecodes"><img alt="YouTube channel" src="https://img.shields.io/badge/YouTube-%40hotelcorporatecodes-12466E?style=flat-square&logo=youtube&logoColor=white&labelColor=0B1F33"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/adsorgcn/hotel-corporate-codes?style=flat-square&color=12466E&labelColor=0B1F33"></a>
 </p>
 
 <p align="center">
-  The reference dataset behind <a href="https://hotelcorporatecodes.com">hotelcorporatecodes.com</a>.<br>
-  Every record is a company's corporate rate code for a hotel group, as plain JSON you can <code>require()</code>.<br>
+  The open reference dataset behind <a href="https://hotelcorporatecodes.com"><b>hotelcorporatecodes.com</b></a>.<br>
+  Every record maps an organization's corporate rate code to a hotel group as plain JSON you can <code>require()</code>, query via MCP, or browse online.<br>
   Unknown values stay <code>null</code>. Nothing is invented to fill a cell.<br>
   <sub>The original HotelCorporateCodes.com. Independent, not affiliated with any hotel group.</sub>
+</p>
+
+<p align="center">
+  <sub>
+    <b>Brand Booking Guides:</b>
+    <a href="https://hotelcorporatecodes.com/marriott-corporate-codes">Marriott</a> &middot;
+    <a href="https://hotelcorporatecodes.com/hilton-corporate-codes">Hilton</a> &middot;
+    <a href="https://hotelcorporatecodes.com/ihg-corporate-codes">IHG</a> &middot;
+    <a href="https://hotelcorporatecodes.com/hyatt-corporate-codes">Hyatt</a> &middot;
+    <a href="https://hotelcorporatecodes.com/wyndham-codes">Wyndham</a> &middot;
+    <a href="https://hotelcorporatecodes.com/radisson-corporate-codes">Radisson</a> &middot;
+    <a href="https://hotelcorporatecodes.com/best-western-codes">Best Western</a> &middot;
+    <a href="https://hotelcorporatecodes.com/choice-hotels-codes">Choice</a> &middot;
+    <a href="https://hotelcorporatecodes.com/accor-codes">Accor</a> &middot;
+    <a href="https://hotelcorporatecodes.com/omni-corporate-codes">Omni</a> &middot;
+    <a href="https://hotelcorporatecodes.com/car-rental-codes">Car Rentals</a>
+  </sub>
 </p>
 
 <br>
@@ -40,7 +59,32 @@
 
 <br>
 
-## Use it in ten seconds
+## Use It in Ten Seconds
+
+<table>
+  <tr>
+    <th width="34%" align="left">1. Node.js &amp; Raw JSON</th>
+    <th width="33%" align="left">2. AI Agents &amp; MCP Server</th>
+    <th width="33%" align="left">3. Web Directory &amp; Pages</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      Install the zero-dependency package:<br><br>
+      <code>npm i @adsorgcn/hotel-corporate-codes</code><br><br>
+      <sub>Ships pure JSON arrays in <a href="data/"><code>data/</code></a> plus <a href="index.js"><code>index.js</code></a>.</sub>
+    </td>
+    <td valign="top">
+      Connect Claude Code, Cursor, or any MCP client:<br><br>
+      <code>claude mcp add --transport http hotel-codes https://hotelcorporatecodes.com/mcp</code><br><br>
+      <sub>Also via <a href="https://hotelcorporatecodes.com/.well-known/mcp.json">MCP card</a>, <a href="https://hotelcorporatecodes.com/api/agent/codes">REST API</a> &amp; <a href="https://hotelcorporatecodes.com/llms.txt"><code>llms.txt</code></a>.</sub>
+    </td>
+    <td valign="top">
+      Browse with per-brand booking steps &amp; check-in FAQs:<br><br>
+      <a href="https://hotelcorporatecodes.com"><b>hotelcorporatecodes.com ↗</b></a><br><br>
+      <sub>Or explore the static <a href="https://adsorgcn.github.io/hotel-corporate-codes/">GitHub Pages collection</a>.</sub>
+    </td>
+  </tr>
+</table>
 
 ```bash
 npm install @adsorgcn/hotel-corporate-codes
@@ -49,17 +93,15 @@ npm install @adsorgcn/hotel-corporate-codes
 ```js
 const codes = require('@adsorgcn/hotel-corporate-codes');
 
-codes.findByCode('000243132');     // [{ brand: 'ihg', company: 'IBM', … }]
+codes.findByCode('000243132');     // [{ brand: 'ihg', company: 'IBM', ... }]
 codes.searchByCompany('siemens');  // Siemens at seven hotel groups
 codes.getBrand('hyatt');           // the 18 Hyatt records
 codes.totalCodes;                  // 290
 ```
 
-Just browsing? Explore the [GitHub Pages collection](https://adsorgcn.github.io/hotel-corporate-codes/) for searchable hotel and car-rental records. [hotelcorporatecodes.com](https://hotelcorporatecodes.com) provides booking steps per brand, and its assistant answers questions about eligibility.
-
 <br>
 
-## What a record looks like
+## What a Record Looks Like
 
 ```json
 {
@@ -88,31 +130,33 @@ Files: one JSON array per hotel group in [`data/`](data/), plus [`data/car-renta
 
 <br>
 
-## The codes
+## The Codes
 
-Ten hotel groups, one table each. Codes shown **bold** carry a reported discount range; the rest are known agreements with no range on file. The last column links to the brand's official page when we have one (*official*), or to the record's page on the site (*site*).
+Ten hotel groups, one table each. Codes shown **bold** carry a reported discount range; the rest are known agreements with no range on file. The Source column links to the brand's official page when we have one (*official*), or to the record's page on the site (*site*). Open each group's guide link for exact rate-entry fields, portfolio sub-brands, and check-in FAQs.
 
 <!-- codes:start -->
 
-| Hotel group | Codes | With reported discount | Where the code goes on the brand site |
-|:------------|------:|-----------------------:|:--------------------------------------|
-| [Marriott Bonvoy](#marriott-bonvoy-127-codes) | **127** | 63 | [marriott.com](https://www.marriott.com) → Special Rates → Corporate/Promo Code |
-| [Hilton Honors](#hilton-honors-51-codes) | **51** | 19 | [hilton.com](https://www.hilton.com) → Special Rates → Corporate Account |
-| [IHG One Rewards](#ihg-one-rewards-29-codes) | **29** | 25 | [ihg.com](https://www.ihg.com) → Rate Preference → Corporate ID |
-| [World of Hyatt](#world-of-hyatt-18-codes) | **18** | 9 | [hyatt.com](https://www.hyatt.com) → Special Rates → Corporate or Group Code |
-| [Wyndham Rewards](#wyndham-rewards-16-codes) | **16** | 6 | [wyndhamhotels.com](https://www.wyndhamhotels.com) → Special Rates → Corporate Code |
-| [Radisson Rewards](#radisson-rewards-30-codes) | **30** | 0 | [radissonhotels.com](https://www.radissonhotels.com) → Corporate account number |
-| [Best Western Rewards](#best-western-rewards-11-codes) | **11** | 2 | [bestwestern.com](https://www.bestwestern.com) → Special Rate → Corporate ID |
-| [Choice Privileges](#choice-privileges-6-codes) | **6** | 2 | [choicehotels.com](https://www.choicehotels.com) → Special Rate → Client ID |
-| [Accor ALL](#accor-all-1-code) | **1** | 1 | [all.accor.com](https://all.accor.com) → Preferential code |
-| [Omni Select Guest](#omni-select-guest-1-code) | **1** | 0 | [omnihotels.com](https://www.omnihotels.com) → Corporate ID |
+| Hotel group | Codes | With reported discount | Where to enter on brand site | Full booking & FAQ guide |
+|:------------|------:|-----------------------:|:-----------------------------|:------------------------:|
+| [Marriott Bonvoy](#marriott-bonvoy-127-codes) | **127** | 63 | [marriott.com](https://www.marriott.com) -> Lowest Regular Rate -> Corp/Promo Code (App: Special Rates) | [Marriott Guide ↗](https://hotelcorporatecodes.com/marriott-corporate-codes) |
+| [Hilton Honors](#hilton-honors-51-codes) | **51** | 19 | [hilton.com](https://www.hilton.com) -> Special rates -> Corporate Account | [Hilton Guide ↗](https://hotelcorporatecodes.com/hilton-corporate-codes) |
+| [IHG One Rewards](#ihg-one-rewards-29-codes) | **29** | 25 | [ihg.com](https://www.ihg.com) -> Rate Preference -> Corporate Special Rate -> Corporate ID | [IHG Guide ↗](https://hotelcorporatecodes.com/ihg-corporate-codes) |
+| [World of Hyatt](#world-of-hyatt-18-codes) | **18** | 9 | [hyatt.com](https://www.hyatt.com) -> Special Rates -> Corporate or Group Code | [Hyatt Guide ↗](https://hotelcorporatecodes.com/hyatt-corporate-codes) |
+| [Wyndham Rewards](#wyndham-rewards-16-codes) | **16** | 6 | [wyndhamhotels.com](https://www.wyndhamhotels.com) -> Special Rates -> Corporate Code | [Wyndham Guide ↗](https://hotelcorporatecodes.com/wyndham-codes) |
+| [Radisson Rewards](#radisson-rewards-30-codes) | **30** | 0 | [radissonhotels.com](https://www.radissonhotels.com) -> Special Rates -> Corporate account ID | [Radisson Guide ↗](https://hotelcorporatecodes.com/radisson-corporate-codes) |
+| [Best Western Rewards](#best-western-rewards-11-codes) | **11** | 2 | [bestwestern.com](https://www.bestwestern.com) -> Special Rates -> Corporate | [Best Western Guide ↗](https://hotelcorporatecodes.com/best-western-codes) |
+| [Choice Privileges](#choice-privileges-6-codes) | **6** | 2 | [choicehotels.com](https://www.choicehotels.com) -> Special Rate -> Special Rate/Corp ID | [Choice Hotels Guide ↗](https://hotelcorporatecodes.com/choice-hotels-codes) |
+| [Accor ALL](#accor-all-1-code) | **1** | 1 | [all.accor.com](https://all.accor.com) -> Business client with contract -> Client code + Access code | [Accor Guide ↗](https://hotelcorporatecodes.com/accor-codes) |
+| [Omni Select Guest](#omni-select-guest-1-code) | **1** | 0 | [omnihotels.com](https://www.omnihotels.com) -> Special rates -> Corporate Code | [Omni Guide ↗](https://hotelcorporatecodes.com/omni-corporate-codes) |
 
 ### Marriott Bonvoy (127 codes)
 
-Enter the code at [marriott.com](https://www.marriott.com) → Special Rates → Corporate/Promo Code.
+- **Booking field:** [marriott.com](https://www.marriott.com) -> Lowest Regular Rate -> Corp/Promo Code (App: Special Rates).
+- **Portfolio brands:** Courtyard, Residence Inn, Fairfield, SpringHill Suites, Sheraton, Westin, JW Marriott, W Hotels, The Ritz-Carlton, St. Regis, Autograph Collection.
+- **Interactive directory & check-in FAQ:** [Marriott Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/marriott-corporate-codes)
 
 <details>
-<summary>Show all 127 codes</summary>
+<summary>Show all 127 Marriott codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
@@ -179,79 +223,81 @@ Enter the code at [marriott.com](https://www.marriott.com) → Special Rates →
 | **`LPR`** | Local Promo Rate | Varies | Varies | ✅ No |  |
 | **`AAA`** | AAA | 5-15% | NA | AAA card |  |
 | **`GOV`** | US Government | Per diem | US | Govt ID |  |
-| `ATK` | A.T. Kearney | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-at-kearney) |
-| `AET` | Aetna | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-aetna) |
-| `AIG` | AIG | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-aig) |
-| `A70` | Alaska Airlines | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-alaska-airlines) |
-| `ALL` | Allstate | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-allstate) |
-| `AA8` | American Airlines | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-american-airlines) |
-| `AFI` | American Family Insurance | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-american-family-insurance) |
-| `AMW` | Amway | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-amway) |
-| `AOL` | AOL | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-aol) |
-| `253568` | APAC | — | Asia | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-apac) |
-| `APP` | Applied Materials | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-applied-materials) |
-| `BOB` | Bank One | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bank-one) |
-| `BEC` | Bechtel | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bechtel) |
-| `256810` | BellSouth | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bellsouth) |
-| `BAR` | Best Available Rate | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-best-available-rate) |
-| `340965` | BlackRock | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-blackrock) |
-| `5298` | BMS | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bms) |
-| `BMW` | BMW | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bmw) |
-| `5171` | Boeing | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-boeing) |
-| `CDH` | Cardinal Health | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-cardinal-health) |
-| `CFA` | Chick-fil-A | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-chick-fil-a) |
-| `CLX` | Clorox | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-clorox) |
-| `CVG` | Convergys | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-convergys) |
-| `281403` | CPI | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-cpi) |
-| `283335` | CVS | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-cvs) |
-| `D86` | De Beers | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-de-beers) |
-| `11353` | Deutsche Bahn | — | EU | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-deutsche-bahn) |
-| `2754` | DirecTV | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-directv) |
-| `253511` | E&Y (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-ey-alt) |
-| `EDD` | Eddie Bauer | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-eddie-bauer) |
-| `EDS` | Electronic Data Systems | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-electronic-data-systems) |
-| `EMC` | EMC | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-emc) |
-| `XOM` | ExxonMobil | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-exxonmobil) |
-| `295936` | Fed Rooms | — | US | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-fed-rooms) |
-| `66272` | Federated | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-federated) |
-| `FUS` | First USA | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-first-usa) |
-| `FLT` | Fleet Bank | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-fleet-bank) |
-| `FPL` | Florida Power | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-florida-power) |
-| `FUJ` | Fuji | — | Asia | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-fuji) |
-| `9360` | GE (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-ge-alt) |
-| `G2D` | General Dynamics | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-general-dynamics) |
-| `4764` | Gillette | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-gillette) |
-| `254797` | Goldman Sachs | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-goldman-sachs) |
-| `17885` | Harvard University | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-harvard-university) |
-| `5444` | HP (alt 2) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-hp-alt-2) |
-| `5105` | HP (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-hp-alt) |
-| `290717` | IIDA | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-iida) |
-| `INL` | Intel (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-intel-alt) |
-| `10053` | Intuitive Surgical | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-intuitive-surgical) |
-| `JCP` | JC Penney | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-jc-penney) |
-| `KRO` | Kroger | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-kroger) |
-| `LGM` | Legg Mason | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-legg-mason) |
-| `LOW` | Lowe's | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-lowes) |
-| `256547` | LVMH | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-lvmh) |
-| `MAA` | Manhattan Associates | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-manhattan-associates) |
-| `MMP` | Marriott Explore | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-marriott-explore) |
-| `363006` | MIT | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-mit) |
-| `59009` | Morgan Stanley (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-morgan-stanley-alt) |
-| `NCY` | National City Bank | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-national-city-bank) |
-| `NOR` | Northrop Grumman | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-northrop-grumman) |
-| `NOV` | Novell | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-novell) |
-| `NVL` | Novellus | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-novellus) |
-| `77377` | Oracle (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-oracle-alt) |
-| `PFE` | Pfizer (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/marriott-pfizer-alt) |
+| `ATK` | A.T. Kearney | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-at-kearney) |
+| `AET` | Aetna | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-aetna) |
+| `AIG` | AIG | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-aig) |
+| `A70` | Alaska Airlines | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-alaska-airlines) |
+| `ALL` | Allstate | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-allstate) |
+| `AA8` | American Airlines | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-american-airlines) |
+| `AFI` | American Family Insurance | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-american-family-insurance) |
+| `AMW` | Amway | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-amway) |
+| `AOL` | AOL | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-aol) |
+| `253568` | APAC | - | Asia | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-apac) |
+| `APP` | Applied Materials | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-applied-materials) |
+| `BOB` | Bank One | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bank-one) |
+| `BEC` | Bechtel | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bechtel) |
+| `256810` | BellSouth | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bellsouth) |
+| `BAR` | Best Available Rate | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-best-available-rate) |
+| `340965` | BlackRock | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-blackrock) |
+| `5298` | BMS | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bms) |
+| `BMW` | BMW | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-bmw) |
+| `5171` | Boeing | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-boeing) |
+| `CDH` | Cardinal Health | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-cardinal-health) |
+| `CFA` | Chick-fil-A | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-chick-fil-a) |
+| `CLX` | Clorox | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-clorox) |
+| `CVG` | Convergys | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-convergys) |
+| `281403` | CPI | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-cpi) |
+| `283335` | CVS | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-cvs) |
+| `D86` | De Beers | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-de-beers) |
+| `11353` | Deutsche Bahn | - | EU | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-deutsche-bahn) |
+| `2754` | DirecTV | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-directv) |
+| `253511` | E&Y (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-ey-alt) |
+| `EDD` | Eddie Bauer | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-eddie-bauer) |
+| `EDS` | Electronic Data Systems | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-electronic-data-systems) |
+| `EMC` | EMC | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-emc) |
+| `XOM` | ExxonMobil | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-exxonmobil) |
+| `295936` | Fed Rooms | - | US | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-fed-rooms) |
+| `66272` | Federated | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-federated) |
+| `FUS` | First USA | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-first-usa) |
+| `FLT` | Fleet Bank | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-fleet-bank) |
+| `FPL` | Florida Power | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-florida-power) |
+| `FUJ` | Fuji | - | Asia | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-fuji) |
+| `9360` | GE (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-ge-alt) |
+| `G2D` | General Dynamics | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-general-dynamics) |
+| `4764` | Gillette | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-gillette) |
+| `254797` | Goldman Sachs | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-goldman-sachs) |
+| `17885` | Harvard University | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-harvard-university) |
+| `5444` | HP (alt 2) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-hp-alt-2) |
+| `5105` | HP (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-hp-alt) |
+| `290717` | IIDA | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-iida) |
+| `INL` | Intel (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-intel-alt) |
+| `10053` | Intuitive Surgical | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-intuitive-surgical) |
+| `JCP` | JC Penney | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-jc-penney) |
+| `KRO` | Kroger | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-kroger) |
+| `LGM` | Legg Mason | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-legg-mason) |
+| `LOW` | Lowe's | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-lowes) |
+| `256547` | LVMH | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-lvmh) |
+| `MAA` | Manhattan Associates | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-manhattan-associates) |
+| `MMP` | Marriott Explore | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-marriott-explore) |
+| `363006` | MIT | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-mit) |
+| `59009` | Morgan Stanley (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-morgan-stanley-alt) |
+| `NCY` | National City Bank | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-national-city-bank) |
+| `NOR` | Northrop Grumman | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-northrop-grumman) |
+| `NOV` | Novell | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-novell) |
+| `NVL` | Novellus | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-novellus) |
+| `77377` | Oracle (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-oracle-alt) |
+| `PFE` | Pfizer (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-pfizer-alt) |
 
 </details>
 
 ### Hilton Honors (51 codes)
 
-Enter the code at [hilton.com](https://www.hilton.com) → Special Rates → Corporate Account. Hilton also publishes company-specific booking pages at `hilton.com/en/preferred-rates/{company}/`.
+- **Booking field:** [hilton.com](https://www.hilton.com) -> Special rates -> Corporate Account. Hilton also publishes company-specific booking pages at `hilton.com/en/preferred-rates/{company}/`.
+- **Portfolio brands:** Hampton by Hilton, DoubleTree, Hilton Garden Inn, Embassy Suites, Homewood Suites, Home2 Suites, Conrad, Waldorf Astoria, Curio, Tapestry.
+- **Interactive directory & check-in FAQ:** [Hilton Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/hilton-corporate-codes)
 
 <details>
-<summary>Show all 51 codes</summary>
+<summary>Show all 51 Hilton codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
@@ -274,47 +320,49 @@ Enter the code at [hilton.com](https://www.hilton.com) → Special Rates → Cor
 | **`8122`** | Ford | 10-15% | NA | ⚠️ Sometimes |  |
 | **`N0710081`** | Bank of America | 10-15% | NA | ⚠️ Sometimes |  |
 | **`AAA`** | AAA | 5-15% | NA | AAA card |  |
-| `N0001542` | 3M | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-3m) |
-| `N0156333` | Accenture (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-accenture-alt) |
-| `N0000046` | AT&T | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-att) |
-| `N0001125` | BASF | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-basf) |
-| `N0437015` | Berkshire Hathaway | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-berkshire-hathaway) |
-| `N2728493` | BP | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-bp) |
-| `N0990552` | CapGemini | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-capgemini) |
-| `N0001420` | Coca-Cola | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-coca-cola) |
-| `N7654328` | Dell | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-dell) |
-| `601560` | Deloitte | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-deloitte) |
-| `N0997136` | Disney | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-disney) |
-| `N0990214` | Dow Chemical | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-dow-chemical) |
-| `D600198360` | FFEIE | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-ffeie) |
-| `N2674000` | Fiat Chrysler | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-fiat-chrysler) |
-| `N0900266` | Ford (alt) | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-ford-alt) |
-| `N0903395` | General Motors | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-general-motors) |
-| `N3846652` | Harley-Davidson | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-harley-davidson) |
-| `N0794705` | Home Depot | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-home-depot) |
-| `N2666284` | IBM (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-ibm-alt) |
-| `N0381437` | JC Penney | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-jc-penney) |
-| `N0990761` | Masco | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-masco) |
-| `N1360871` | McDonald's | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-mcdonalds) |
-| `N9890367` | McKesson | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-mckesson) |
-| `N2741095` | McKinsey | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-mckinsey) |
-| `N4083580` | Nestlé | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-nestl) |
-| `N0992835` | Oracle (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-oracle-alt) |
-| `N0000537` | Procter & Gamble | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-procter-gamble) |
-| `N0000576` | Shell | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-shell) |
-| `D343260360` | Sixt | — | EU | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-sixt) |
-| `N4083735` | Target | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-target) |
-| `N2435318` | Volvo (alt) | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-volvo-alt) |
-| `N0156393` | Wells Fargo | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hilton-wells-fargo) |
+| `N0001542` | 3M | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-3m) |
+| `N0156333` | Accenture (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-accenture-alt) |
+| `N0000046` | AT&T | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-att) |
+| `N0001125` | BASF | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-basf) |
+| `N0437015` | Berkshire Hathaway | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-berkshire-hathaway) |
+| `N2728493` | BP | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-bp) |
+| `N0990552` | CapGemini | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-capgemini) |
+| `N0001420` | Coca-Cola | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-coca-cola) |
+| `N7654328` | Dell | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-dell) |
+| `601560` | Deloitte | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-deloitte) |
+| `N0997136` | Disney | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-disney) |
+| `N0990214` | Dow Chemical | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-dow-chemical) |
+| `D600198360` | FFEIE | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-ffeie) |
+| `N2674000` | Fiat Chrysler | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-fiat-chrysler) |
+| `N0900266` | Ford (alt) | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-ford-alt) |
+| `N0903395` | General Motors | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-general-motors) |
+| `N3846652` | Harley-Davidson | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-harley-davidson) |
+| `N0794705` | Home Depot | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-home-depot) |
+| `N2666284` | IBM (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-ibm-alt) |
+| `N0381437` | JC Penney | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-jc-penney) |
+| `N0990761` | Masco | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-masco) |
+| `N1360871` | McDonald's | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-mcdonalds) |
+| `N9890367` | McKesson | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-mckesson) |
+| `N2741095` | McKinsey | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-mckinsey) |
+| `N4083580` | Nestlé | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-nestl) |
+| `N0992835` | Oracle (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-oracle-alt) |
+| `N0000537` | Procter & Gamble | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-procter-gamble) |
+| `N0000576` | Shell | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-shell) |
+| `D343260360` | Sixt | - | EU | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-sixt) |
+| `N4083735` | Target | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-target) |
+| `N2435318` | Volvo (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-volvo-alt) |
+| `N0156393` | Wells Fargo | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-wells-fargo) |
 
 </details>
 
 ### IHG One Rewards (29 codes)
 
-Enter the code at [ihg.com](https://www.ihg.com) → Rate Preference → Corporate ID.
+- **Booking field:** [ihg.com](https://www.ihg.com) -> Rate Preference -> Corporate Special Rate -> Corporate ID.
+- **Portfolio brands:** Holiday Inn, Holiday Inn Express, Crowne Plaza, InterContinental, Kimpton, Hotel Indigo, Staybridge Suites, Candlewood Suites, voco, Six Senses.
+- **Interactive directory & check-in FAQ:** [IHG Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/ihg-corporate-codes)
 
 <details>
-<summary>Show all 29 codes</summary>
+<summary>Show all 29 IHG codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
@@ -342,20 +390,22 @@ Enter the code at [ihg.com](https://www.ihg.com) → Rate Preference → Corpora
 | **`128554`** | Motorola | 8-10% | NA | ✅ Rarely |  |
 | **`787158528`** | Perkopolis | Varies | NA | ✅ No |  |
 | **`AAA`** | AAA | 5-10% | NA | AAA card |  |
-| **`954984999`** | Global E | Varies (Global E corporate rate) | US | — | [official ↗](https://www.ihg.com/crowneplaza/hotels/pl/pl/atlanta/atlcp/hoteldetail/global-e) |
-| `100862437` | Ace Hardware | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/ihg-ace-hardware) |
-| `ASU` | Arizona State University | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/ihg-arizona-state-university) |
-| `251321` | Bayer | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/ihg-bayer) |
-| `262552` | ConocoPhillips | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/ihg-conocophillips) |
+| **`954984999`** | Global E | Varies (Global E corporate rate) | US | - | [official ↗](https://www.ihg.com/crowneplaza/hotels/pl/pl/atlanta/atlcp/hoteldetail/global-e) |
+| `100862437` | Ace Hardware | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/ihg-ace-hardware) |
+| `ASU` | Arizona State University | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/ihg-arizona-state-university) |
+| `251321` | Bayer | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/ihg-bayer) |
+| `262552` | ConocoPhillips | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/ihg-conocophillips) |
 
 </details>
 
 ### World of Hyatt (18 codes)
 
-Enter the code at [hyatt.com](https://www.hyatt.com) → Special Rates → Corporate or Group Code.
+- **Booking field:** [hyatt.com](https://www.hyatt.com) -> Special Rates -> Corporate or Group Code.
+- **Portfolio brands:** Hyatt Regency, Grand Hyatt, Hyatt Place, Hyatt House, Hyatt Centric, Park Hyatt, Andaz, Thompson Hotels, Alila, JdV by Hyatt.
+- **Interactive directory & check-in FAQ:** [Hyatt Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/hyatt-corporate-codes)
 
 <details>
-<summary>Show all 18 codes</summary>
+<summary>Show all 18 Hyatt codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
@@ -368,24 +418,26 @@ Enter the code at [hyatt.com](https://www.hyatt.com) → Special Rates → Corpo
 | **`60155`** | Samsung | 10-15% | Global | ⚠️ Sometimes |  |
 | **`69333`** | US Government | Per diem | US | ❌ Required |  |
 | **`AAA`** | AAA | 5-10% | NA | AAA card |  |
-| `15985` | AAA (alt 2) | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aaa-alt-2) |
-| `17500` | AAA (alt) | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aaa-alt) |
-| `27450` | AON | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aon) |
-| `79103` | Bank of America | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-bank-of-america) |
-| `86458` | BMW | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-bmw) |
-| `97920` | BNP Paribas | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-bnp-paribas) |
-| `88762` | BP | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-bp) |
-| `13365` | Cisco | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-cisco) |
-| `68083` | Company TVL Rate | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-company-tvl-rate) |
+| `15985` | AAA (alt 2) | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aaa-alt-2) |
+| `17500` | AAA (alt) | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aaa-alt) |
+| `27450` | AON | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aon) |
+| `79103` | Bank of America | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-bank-of-america) |
+| `86458` | BMW | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-bmw) |
+| `97920` | BNP Paribas | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-bnp-paribas) |
+| `88762` | BP | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-bp) |
+| `13365` | Cisco | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-cisco) |
+| `68083` | Company TVL Rate | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-company-tvl-rate) |
 
 </details>
 
 ### Wyndham Rewards (16 codes)
 
-Enter the code at [wyndhamhotels.com](https://www.wyndhamhotels.com) → Special Rates → Corporate Code.
+- **Booking field:** [wyndhamhotels.com](https://www.wyndhamhotels.com) -> Special Rates -> Corporate Code.
+- **Portfolio brands:** La Quinta, Days Inn, Super 8, Ramada, Wingate, Wyndham Garden, Microtel, Baymont, Hawthorn, Trademark Collection.
+- **Interactive directory & check-in FAQ:** [Wyndham Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/wyndham-codes)
 
 <details>
-<summary>Show all 16 codes</summary>
+<summary>Show all 16 Wyndham codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
@@ -395,105 +447,113 @@ Enter the code at [wyndhamhotels.com](https://www.wyndhamhotels.com) → Special
 | **`8000000082`** | Access Development | Up to 20% off Standard Rate | US | Membership proof at check-in | [official ↗](https://www.wyndhamhotels.com/hotel-deals/access) |
 | **`1000089912`** | OfferFit | 20% off Best Available Rate | US | OfferFit employees | [official ↗](https://www.wyndhamhotels.com/hotel-deals/offerfit-friends-and-family) |
 | **`8000002970`** | Passport Unlimited | Up to 20% off Standard Rate | US | Membership proof at check-in | [official ↗](https://www.wyndhamhotels.com/hotel-deals/passport) |
-| `8000000066` | ABN | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-abn) |
-| `1000007598` | AIChE | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-aiche) |
-| `1000010014` | ASCP | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-ascp) |
-| `1000008537` | Business Advantage Plus | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-business-advantage-plus) |
-| `803277` | Century 21 | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-century-21) |
-| `1000008946` | Civil Air Patrol | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-civil-air-patrol) |
-| `1000000265` | EC Purchasing | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-ec-purchasing) |
-| `1000007604` | MTA | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-mta) |
-| `1000007844` | NYSUT | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-nysut) |
-| `55067752` | SmithBucklin | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-smithbucklin) |
+| `8000000066` | ABN | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-abn) |
+| `1000007598` | AIChE | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-aiche) |
+| `1000010014` | ASCP | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-ascp) |
+| `1000008537` | Business Advantage Plus | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-business-advantage-plus) |
+| `803277` | Century 21 | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-century-21) |
+| `1000008946` | Civil Air Patrol | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-civil-air-patrol) |
+| `1000000265` | EC Purchasing | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-ec-purchasing) |
+| `1000007604` | MTA | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-mta) |
+| `1000007844` | NYSUT | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-nysut) |
+| `55067752` | SmithBucklin | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-smithbucklin) |
 
 </details>
 
 ### Radisson Rewards (30 codes)
 
-Enter the code at [radissonhotels.com](https://www.radissonhotels.com) → Corporate account number.
+- **Booking field:** [radissonhotels.com](https://www.radissonhotels.com) -> Special Rates -> Corporate account ID.
+- **Portfolio brands:** Radisson Blu, Radisson RED, Radisson Collection, Radisson Individuals, Park Plaza, Park Inn by Radisson, Country Inn & Suites.
+- **Interactive directory & check-in FAQ:** [Radisson Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/radisson-corporate-codes)
 
 <details>
-<summary>Show all 30 codes</summary>
+<summary>Show all 30 Radisson codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| `WP1229` | 3M | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-3m) |
-| `73362` | A&W Food Services | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-aw-food-services) |
-| `41289` | ABB | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-abb) |
-| `10478` | Abbott Laboratories | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-abbott-laboratories) |
-| `14410` | Accenture | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-accenture) |
-| `61709` | Aecom | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-aecom) |
-| `64410` | Agilent Technologies | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-agilent-technologies) |
-| `55957` | Agrium | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-agrium) |
-| `47273` | Air Canada | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-air-canada) |
-| `WC2279` | Allergan | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-allergan) |
-| `55816` | AT&T | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-att) |
-| `72694` | Bank of America | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-bank-of-america) |
-| `20494` | Boeing | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-boeing) |
-| `27810` | Cisco | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-cisco) |
-| `54614` | Dell | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-dell) |
-| `72736` | Deloitte | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-deloitte) |
-| `50614` | ExxonMobil | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-exxonmobil) |
-| `67614` | FedEx | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-fedex) |
-| `14812` | GE | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-ge) |
-| `57614` | Google | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-google) |
-| `56614` | HP | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-hp) |
-| `18608` | IBM | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-ibm) |
-| `22700` | Intel | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-intel) |
-| `29614` | Johnson & Johnson | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-johnson-johnson) |
-| `43614` | Microsoft | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-microsoft) |
-| `10002` | Oracle | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-oracle) |
-| `47614` | Pfizer | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-pfizer) |
-| `60614` | Shell | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-shell) |
-| `36008` | Siemens | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-siemens) |
-| `31814` | Toyota | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/radisson-toyota) |
+| `WP1229` | 3M | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-3m) |
+| `73362` | A&W Food Services | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-aw-food-services) |
+| `41289` | ABB | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-abb) |
+| `10478` | Abbott Laboratories | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-abbott-laboratories) |
+| `14410` | Accenture | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-accenture) |
+| `61709` | Aecom | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-aecom) |
+| `64410` | Agilent Technologies | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-agilent-technologies) |
+| `55957` | Agrium | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-agrium) |
+| `47273` | Air Canada | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-air-canada) |
+| `WC2279` | Allergan | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-allergan) |
+| `55816` | AT&T | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-att) |
+| `72694` | Bank of America | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-bank-of-america) |
+| `20494` | Boeing | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-boeing) |
+| `27810` | Cisco | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-cisco) |
+| `54614` | Dell | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-dell) |
+| `72736` | Deloitte | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-deloitte) |
+| `50614` | ExxonMobil | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-exxonmobil) |
+| `67614` | FedEx | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-fedex) |
+| `14812` | GE | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-ge) |
+| `57614` | Google | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-google) |
+| `56614` | HP | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-hp) |
+| `18608` | IBM | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-ibm) |
+| `22700` | Intel | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-intel) |
+| `29614` | Johnson & Johnson | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-johnson-johnson) |
+| `43614` | Microsoft | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-microsoft) |
+| `10002` | Oracle | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-oracle) |
+| `47614` | Pfizer | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-pfizer) |
+| `60614` | Shell | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-shell) |
+| `36008` | Siemens | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-siemens) |
+| `31814` | Toyota | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/radisson-toyota) |
 
 </details>
 
 ### Best Western Rewards (11 codes)
 
-Enter the code at [bestwestern.com](https://www.bestwestern.com) → Special Rate → Corporate ID.
+- **Booking field:** [bestwestern.com](https://www.bestwestern.com) -> Special Rates -> Corporate.
+- **Portfolio brands:** Best Western, Best Western Plus, Best Western Premier, BW Premier Collection, SureStay, WorldHotels, Aiden, Glo.
+- **Interactive directory & check-in FAQ:** [Best Western Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/best-western-codes)
 
 <details>
-<summary>Show all 11 codes</summary>
+<summary>Show all 11 Best Western codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
 | **`01261720`** | Siemens | 10-15% | Global | ✅ No |  |
 | **`AAA`** | AAA | 5-10% | NA | AAA card |  |
-| `1333080` | Accenture | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-accenture) |
-| `1402540` | Bank of America | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-bank-of-america) |
-| `1476170` | Best Business Worldwide | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-best-business-worldwide) |
-| `1388930` | California IT | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-california-it) |
-| `1374180` | Deloitte | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-deloitte) |
-| `1353080` | FedEx | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-fedex) |
-| `101841` | Ford | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-ford) |
-| `322510` | GE | — | Global | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-ge) |
-| `1402610` | Joe's House | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-joes-house) |
+| `1333080` | Accenture | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-accenture) |
+| `1402540` | Bank of America | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-bank-of-america) |
+| `1476170` | Best Business Worldwide | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-best-business-worldwide) |
+| `1388930` | California IT | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-california-it) |
+| `1374180` | Deloitte | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-deloitte) |
+| `1353080` | FedEx | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-fedex) |
+| `101841` | Ford | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-ford) |
+| `322510` | GE | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-ge) |
+| `1402610` | Joe's House | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-joes-house) |
 
 </details>
 
 ### Choice Privileges (6 codes)
 
-Enter the code at [choicehotels.com](https://www.choicehotels.com) → Special Rate → Client ID.
+- **Booking field:** [choicehotels.com](https://www.choicehotels.com) -> Special Rate -> Special Rate/Corp ID.
+- **Portfolio brands:** Comfort Inn, Comfort Suites, Quality Inn, Sleep Inn, Cambria, Ascend Collection, Country Inn & Suites, WoodSpring Suites, MainStay Suites.
+- **Interactive directory & check-in FAQ:** [Choice Hotels Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/choice-hotels-codes)
 
 <details>
-<summary>Show all 6 codes</summary>
+<summary>Show all 6 Choice Hotels codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
 | **`00058650`** | Siemens | 10-12% | Global | ✅ No |  |
 | **`AAA`** | AAA | 5-10% | NA | AAA card |  |
-| `845160` | ABN | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/choice-abn) |
-| `00845160` | Allied Business Network | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/choice-allied-business-network) |
-| `76514` | Harvard | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/choice-harvard) |
-| `318810` | Yale University | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/choice-yale-university) |
+| `845160` | ABN | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/choice-abn) |
+| `00845160` | Allied Business Network | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/choice-allied-business-network) |
+| `76514` | Harvard | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/choice-harvard) |
+| `318810` | Yale University | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/choice-yale-university) |
 
 </details>
 
 ### Accor ALL (1 code)
 
-Enter the code at [all.accor.com](https://all.accor.com) → Preferential code.
+- **Booking field:** [all.accor.com](https://all.accor.com) -> Business client with contract -> Client code + Access code.
+- **Portfolio brands:** Sofitel, Fairmont, Raffles, Pullman, Novotel, Mercure, MGallery, Swissotel, Movenpick, ibis, ibis Styles, Adagio.
+- **Interactive directory & check-in FAQ:** [Accor Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/accor-codes)
 
 <details>
 <summary>Show the code</summary>
@@ -506,14 +566,16 @@ Enter the code at [all.accor.com](https://all.accor.com) → Preferential code.
 
 ### Omni Select Guest (1 code)
 
-Enter the code at [omnihotels.com](https://www.omnihotels.com) → Corporate ID.
+- **Booking field:** [omnihotels.com](https://www.omnihotels.com) -> Special rates -> Corporate Code.
+- **Portfolio brands:** Omni Hotels & Resorts.
+- **Interactive directory & check-in FAQ:** [Omni Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/omni-corporate-codes)
 
 <details>
 <summary>Show the code</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| `N0099999` | AT&T | — | NA | — | [site ↗](https://hotelcorporatecodes.com/codes/omni-att) |
+| `N0099999` | AT&T | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/omni-att) |
 
 </details>
 
@@ -521,7 +583,9 @@ Enter the code at [omnihotels.com](https://www.omnihotels.com) → Corporate ID.
 
 <br>
 
-## Car rental agreements
+## Car Rental Agreements
+
+Full booking and insurance eligibility guidance: [**Car Rental Reference Codes ↗**](https://hotelcorporatecodes.com/car-rental-codes) &middot; [**National Car Rental Corporate Guide ↗**](https://hotelcorporatecodes.com/national-rental-car-rental-corporate-codes.html)
 
 | Brand | Company | Business reference | Leisure reference | Where it goes | Note |
 |:------|:--------|:-------------------|:------------------|:--------------|:-----|
@@ -535,18 +599,18 @@ Business and leisure references can carry different terms. Choose the one allowe
 
 <br>
 
-## Codes that need no company
+## Codes That Need No Company
 
 | Code | Program | Reported discount | What you need |
 |:-----|:--------|:------------------|:--------------|
 | `AAA` | American Automobile Association | 5-15% | AAA membership card |
 | `AARP` | Senior rate | 5-15% | Age 62+ (65+ at Hilton) |
-| `MEB` | Marriott eBreaks | 20% off weekends | Nothing (North America, Fri–Sun) |
+| `MEB` | Marriott eBreaks | 20% off weekends | Nothing (North America, Fri to Sun) |
 | `GOV` | US Government | Per diem rates | Government ID |
 
 <br>
 
-## Field notes
+## Field Notes
 
 - **Checks vary by hotel.** Some hotels ask every corporate-rate guest for proof and some rarely ask. Either way, eligibility comes from your organisation's agreement, not from whether anyone checks.
 - **Compare before you book.** A corporate rate is not automatically the lowest; weekend promotions and flash sales can beat it for the same room and dates.
@@ -571,7 +635,7 @@ Short explainers on the [Hotel Corporate Codes](https://www.youtube.com/@hotelco
 
 <br>
 
-## Where the data comes from
+## Where the Data Comes From
 
 - **Site mirror.** 286 of the 290 hotel records match what [hotelcorporatecodes.com](https://hotelcorporatecodes.com) serves through its public `/api/agent/codes` endpoint. The other 4 (IHG Global E; Wyndham Access Development, OfferFit and Passport Unlimited) come from official pages through the data releases below and are not on the site yet. Discount ranges, regions and ID notes on the original 123 records are traveller reports collected over years; the newer records carry `null` until someone reports.
 - **Evidence-graded releases.** Codes added with an official source are published as tagged releases `data-v1.0.N` on the [`hotel-data-maintenance`](https://github.com/adsorgcn/hotel-corporate-codes/tree/hotel-data-maintenance) branch, each with the source URL and the month it was checked.
@@ -641,12 +705,21 @@ See [the reference checks](https://github.com/adsorgcn/hotel-corporate-codes/blo
 
 ## Related
 
-- [hotelcorporatecodes.com](https://hotelcorporatecodes.com) — the site this data powers, with per-brand booking steps and an eligibility assistant
-- [Hotel Corporate Codes on YouTube](https://www.youtube.com/@hotelcorporatecodes) — short videos on eligibility, booking and what to check, from the same team
-- [iLang Protocol](https://ilang.ai) — the AI-native format the site's machine-readable index is written in
+- [hotelcorporatecodes.com](https://hotelcorporatecodes.com): the live directory this dataset powers, with per-brand booking steps, check-in FAQs, and an eligibility assistant
+- [Hotel Corporate Codes on YouTube](https://www.youtube.com/@hotelcorporatecodes): short videos on eligibility, booking and what to check, from the same team
+- [iLang Protocol](https://ilang.ai): the deterministic AI protocol powering the site's [`llms.txt`](https://hotelcorporatecodes.com/llms.txt) and [`/ai/`](https://hotelcorporatecodes.com/ai/) agent index ([`@ilang-ai`](https://github.com/ilang-ai) &middot; [`@ilanginc`](https://x.com/ilanginc))
 
-<br>
+## Star History
 
 <p align="center">
-  <sub>MIT © <a href="https://hotelcorporatecodes.com">HotelCorporateCodes</a> · Codes are reference records, not guarantees. Confirm eligibility with your organisation and the hotel before you book.</sub>
+  <a href="https://star-history.com/#adsorgcn/hotel-corporate-codes&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=adsorgcn/hotel-corporate-codes&type=Date&theme=dark">
+      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=adsorgcn/hotel-corporate-codes&type=Date" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>MIT &copy; <a href="https://hotelcorporatecodes.com">HotelCorporateCodes</a> &middot; Codes are reference records, not guarantees. Confirm eligibility with your organisation and the hotel before you book.</sub>
 </p>

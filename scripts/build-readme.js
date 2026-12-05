@@ -3,8 +3,8 @@
  * Regenerates the data-driven parts of README.md from data/*.json.
  *
  * Two regions are rewritten; everything outside them is hand-written and left untouched:
- *   <!-- stats:start --> … <!-- stats:end -->   the at-a-glance strip (counts)
- *   <!-- codes:start --> … <!-- codes:end -->   the per-brand index + collapsible code tables
+ *   <!-- stats:start --> ... <!-- stats:end -->   the at-a-glance strip (counts)
+ *   <!-- codes:start --> ... <!-- codes:end -->   the per-brand index + collapsible code tables
  *
  *   node scripts/build-readme.js          # rewrite README.md
  *   node scripts/build-readme.js --check  # exit 1 if README.md is out of date
@@ -21,18 +21,112 @@ const REGIONS = {
   codes: { start: '<!-- codes:start -->', end: '<!-- codes:end -->', render: renderCodes }
 };
 
-/** README order. `where` is the booking field on the brand's own site, kept verbatim. */
+/**
+ * README order. `where` and `subBrands` match hotelcorporatecodes.com v1.15.0 (verified 2026-12-05).
+ * `hubUrl` links directly to each hotel group's full booking & eligibility guide on the site.
+ */
 const SECTIONS = [
-  { key: 'marriott', program: 'Marriott Bonvoy', brand: 'Marriott', site: 'marriott.com', url: 'https://www.marriott.com', where: 'Special Rates → Corporate/Promo Code' },
-  { key: 'hilton', program: 'Hilton Honors', brand: 'Hilton', site: 'hilton.com', url: 'https://www.hilton.com', where: 'Special Rates → Corporate Account', note: 'Hilton also publishes company-specific booking pages at `hilton.com/en/preferred-rates/{company}/`.' },
-  { key: 'ihg', program: 'IHG One Rewards', brand: 'IHG', site: 'ihg.com', url: 'https://www.ihg.com', where: 'Rate Preference → Corporate ID' },
-  { key: 'hyatt', program: 'World of Hyatt', brand: 'Hyatt', site: 'hyatt.com', url: 'https://www.hyatt.com', where: 'Special Rates → Corporate or Group Code' },
-  { key: 'wyndham', program: 'Wyndham Rewards', brand: 'Wyndham', site: 'wyndhamhotels.com', url: 'https://www.wyndhamhotels.com', where: 'Special Rates → Corporate Code' },
-  { key: 'radisson', program: 'Radisson Rewards', brand: 'Radisson', site: 'radissonhotels.com', url: 'https://www.radissonhotels.com', where: 'Corporate account number' },
-  { key: 'bestwestern', program: 'Best Western Rewards', brand: 'Best Western', site: 'bestwestern.com', url: 'https://www.bestwestern.com', where: 'Special Rate → Corporate ID' },
-  { key: 'choice', program: 'Choice Privileges', brand: 'Choice Hotels', site: 'choicehotels.com', url: 'https://www.choicehotels.com', where: 'Special Rate → Client ID' },
-  { key: 'accor', program: 'Accor ALL', brand: 'Accor', site: 'all.accor.com', url: 'https://all.accor.com', where: 'Preferential code' },
-  { key: 'omni', program: 'Omni Select Guest', brand: 'Omni', site: 'omnihotels.com', url: 'https://www.omnihotels.com', where: 'Corporate ID' }
+  {
+    key: 'marriott',
+    program: 'Marriott Bonvoy',
+    brand: 'Marriott',
+    site: 'marriott.com',
+    url: 'https://www.marriott.com',
+    hubUrl: 'https://hotelcorporatecodes.com/marriott-corporate-codes',
+    where: 'Lowest Regular Rate -> Corp/Promo Code (App: Special Rates)',
+    subBrands: 'Courtyard, Residence Inn, Fairfield, SpringHill Suites, Sheraton, Westin, JW Marriott, W Hotels, The Ritz-Carlton, St. Regis, Autograph Collection'
+  },
+  {
+    key: 'hilton',
+    program: 'Hilton Honors',
+    brand: 'Hilton',
+    site: 'hilton.com',
+    url: 'https://www.hilton.com',
+    hubUrl: 'https://hotelcorporatecodes.com/hilton-corporate-codes',
+    where: 'Special rates -> Corporate Account',
+    subBrands: 'Hampton by Hilton, DoubleTree, Hilton Garden Inn, Embassy Suites, Homewood Suites, Home2 Suites, Conrad, Waldorf Astoria, Curio, Tapestry',
+    note: 'Hilton also publishes company-specific booking pages at `hilton.com/en/preferred-rates/{company}/`.'
+  },
+  {
+    key: 'ihg',
+    program: 'IHG One Rewards',
+    brand: 'IHG',
+    site: 'ihg.com',
+    url: 'https://www.ihg.com',
+    hubUrl: 'https://hotelcorporatecodes.com/ihg-corporate-codes',
+    where: 'Rate Preference -> Corporate Special Rate -> Corporate ID',
+    subBrands: 'Holiday Inn, Holiday Inn Express, Crowne Plaza, InterContinental, Kimpton, Hotel Indigo, Staybridge Suites, Candlewood Suites, voco, Six Senses'
+  },
+  {
+    key: 'hyatt',
+    program: 'World of Hyatt',
+    brand: 'Hyatt',
+    site: 'hyatt.com',
+    url: 'https://www.hyatt.com',
+    hubUrl: 'https://hotelcorporatecodes.com/hyatt-corporate-codes',
+    where: 'Special Rates -> Corporate or Group Code',
+    subBrands: 'Hyatt Regency, Grand Hyatt, Hyatt Place, Hyatt House, Hyatt Centric, Park Hyatt, Andaz, Thompson Hotels, Alila, JdV by Hyatt'
+  },
+  {
+    key: 'wyndham',
+    program: 'Wyndham Rewards',
+    brand: 'Wyndham',
+    site: 'wyndhamhotels.com',
+    url: 'https://www.wyndhamhotels.com',
+    hubUrl: 'https://hotelcorporatecodes.com/wyndham-codes',
+    where: 'Special Rates -> Corporate Code',
+    subBrands: 'La Quinta, Days Inn, Super 8, Ramada, Wingate, Wyndham Garden, Microtel, Baymont, Hawthorn, Trademark Collection'
+  },
+  {
+    key: 'radisson',
+    program: 'Radisson Rewards',
+    brand: 'Radisson',
+    site: 'radissonhotels.com',
+    url: 'https://www.radissonhotels.com',
+    hubUrl: 'https://hotelcorporatecodes.com/radisson-corporate-codes',
+    where: 'Special Rates -> Corporate account ID',
+    subBrands: 'Radisson Blu, Radisson RED, Radisson Collection, Radisson Individuals, Park Plaza, Park Inn by Radisson, Country Inn & Suites'
+  },
+  {
+    key: 'bestwestern',
+    program: 'Best Western Rewards',
+    brand: 'Best Western',
+    site: 'bestwestern.com',
+    url: 'https://www.bestwestern.com',
+    hubUrl: 'https://hotelcorporatecodes.com/best-western-codes',
+    where: 'Special Rates -> Corporate',
+    subBrands: 'Best Western, Best Western Plus, Best Western Premier, BW Premier Collection, SureStay, WorldHotels, Aiden, Glo'
+  },
+  {
+    key: 'choice',
+    program: 'Choice Privileges',
+    brand: 'Choice Hotels',
+    site: 'choicehotels.com',
+    url: 'https://www.choicehotels.com',
+    hubUrl: 'https://hotelcorporatecodes.com/choice-hotels-codes',
+    where: 'Special Rate -> Special Rate/Corp ID',
+    subBrands: 'Comfort Inn, Comfort Suites, Quality Inn, Sleep Inn, Cambria, Ascend Collection, Country Inn & Suites, WoodSpring Suites, MainStay Suites'
+  },
+  {
+    key: 'accor',
+    program: 'Accor ALL',
+    brand: 'Accor',
+    site: 'all.accor.com',
+    url: 'https://all.accor.com',
+    hubUrl: 'https://hotelcorporatecodes.com/accor-codes',
+    where: 'Business client with contract -> Client code + Access code',
+    subBrands: 'Sofitel, Fairmont, Raffles, Pullman, Novotel, Mercure, MGallery, Swissotel, Movenpick, ibis, ibis Styles, Adagio'
+  },
+  {
+    key: 'omni',
+    program: 'Omni Select Guest',
+    brand: 'Omni',
+    site: 'omnihotels.com',
+    url: 'https://www.omnihotels.com',
+    hubUrl: 'https://hotelcorporatecodes.com/omni-corporate-codes',
+    where: 'Special rates -> Corporate Code',
+    subBrands: 'Omni Hotels & Resorts'
+  }
 ];
 
 const TABLE_HEADER = [
@@ -40,14 +134,14 @@ const TABLE_HEADER = [
   '|:-----|:--------|:---------|:-------|:---------|:------:|'
 ].join('\n');
 
-/** Escape a cell value for a markdown table; unknown (null/empty) → em dash. */
+/** Escape a cell value for a markdown table; unknown (null/empty) -> ASCII hyphen. */
 function cell(value) {
-  if (value === null || value === undefined || value === '') return '—';
+  if (value === null || value === undefined || value === '') return '-';
   return String(value).replace(/\|/g, '\\|');
 }
 
 function idCheck(value) {
-  if (value === null || value === undefined || value === '') return '—';
+  if (value === null || value === undefined || value === '') return '-';
   const text = cell(value);
   switch (String(value).trim().toLowerCase()) {
     case 'no':
@@ -96,16 +190,16 @@ function plural(n, one, many) {
   return `${n} ${n === 1 ? one : many}`;
 }
 
-/** Per-brand index: one row per hotel group, linking to its section below. */
+/** Per-brand index: links both to the anchor table below and to the live Brand Hub guide on hotelcorporatecodes.com. */
 function indexTable() {
   const lines = [
-    '| Hotel group | Codes | With reported discount | Where the code goes on the brand site |',
-    '|:------------|------:|-----------------------:|:--------------------------------------|'
+    '| Hotel group | Codes | With reported discount | Where to enter on brand site | Full booking & FAQ guide |',
+    '|:------------|------:|-----------------------:|:-----------------------------|:------------------------:|'
   ];
   for (const s of SECTIONS) {
     const records = codes.getBrand(s.key);
     const reported = records.filter((r) => r.discount !== null && r.discount !== undefined).length;
-    lines.push(`| [${s.program}](#${anchor(s)}) | **${records.length}** | ${reported} | [${s.site}](${s.url}) → ${s.where} |`);
+    lines.push(`| [${s.program}](#${anchor(s)}) | **${records.length}** | ${reported} | [${s.site}](${s.url}) -> ${s.where} | [${s.brand} Guide ↗](${s.hubUrl}) |`);
   }
   return lines.join('\n');
 }
@@ -120,10 +214,12 @@ function section(s) {
   const out = [
     `### ${s.program} (${plural(rows.length, 'code', 'codes')})`,
     '',
-    `Enter the code at [${s.site}](${s.url}) → ${s.where}.${s.note ? ' ' + s.note : ''}`,
+    `- **Booking field:** [${s.site}](${s.url}) -> ${s.where}.${s.note ? ' ' + s.note : ''}`,
+    `- **Portfolio brands:** ${s.subBrands}.`,
+    `- **Interactive directory & check-in FAQ:** [${s.brand} Corporate Codes on HotelCorporateCodes.com ↗](${s.hubUrl})`,
     '',
     '<details>',
-    `<summary>${rows.length === 1 ? 'Show the code' : `Show all ${rows.length} codes`}</summary>`,
+    `<summary>${rows.length === 1 ? 'Show the code' : `Show all ${rows.length} ${s.brand} codes`}</summary>`,
     '',
     table(rows),
     '',
@@ -177,7 +273,7 @@ function main() {
 
   if (process.argv.includes('--check')) {
     if (changed) {
-      console.error('README.md is out of date — run `npm run build:readme`');
+      console.error('README.md is out of date: run `npm run build:readme`');
       process.exit(1);
     }
     console.log('README.md is up to date');
