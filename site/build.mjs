@@ -86,7 +86,7 @@ export async function build(output = join(root, '_site')) {
     url: siteUrl, identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: versionDoi },
     sameAs: ['https://hotelcorporatecodes.com/', 'https://zenodo.org/records/24061854', gitHub, 'https://www.npmjs.com/package/@adsorgcn/hotel-corporate-codes'],
     license: 'https://spdx.org/licenses/MIT.html', inLanguage: 'en',
-    creator: { '@type': 'Person', name: 'Long Quan Zhu', sameAs: 'https://orcid.org/0009-0004-4540-8082' },
+    creator: { '@type': 'Organization', name: 'iLang Inc.', url: 'https://ilang.ai' },
     citation: papers.map(paper => 'https://doi.org/' + paper.identifier),
     distribution: (await readdir(join(root, 'data'))).filter(file => file.endsWith('.json')).sort().map(file => ({ '@type': 'DataDownload', name: file, contentUrl: `https://raw.githubusercontent.com/adsorgcn/hotel-corporate-codes/${sourceCommit}/data/${file}`, encodingFormat: 'application/json' })),
   };
@@ -96,7 +96,7 @@ export async function build(output = join(root, '_site')) {
 <meta name="description" content="Explore ${hotels} hotel corporate-rate code records across ${hotelBrands.length} hotel groups. Find your organisation, check the conditions, and book directly with the hotel.">
 <link rel="canonical" href="${siteUrl}"><meta name="theme-color" content="#853e47">
 <meta property="og:type" content="website"><meta property="og:title" content="Hotel Corporate Codes"><meta property="og:description" content="Every stay starts with the right code. Explore ${hotels} hotel records across ${hotelBrands.length} groups."><meta property="og:url" content="${siteUrl}"><meta property="og:image" content="${siteUrl}assets/hotel-courtyard.jpg"><meta name="twitter:card" content="summary_large_image">
-<meta name="citation_title" content="${escape(zenodo.title)}"><meta name="citation_author" content="Long Quan Zhu"><meta name="citation_doi" content="${versionDoi}"><meta name="citation_publication_date" content="2026-11-08"><meta name="citation_public_url" content="${siteUrl}">
+<meta name="citation_title" content="${escape(zenodo.title)}"><meta name="citation_author" content="iLang Inc."><meta name="citation_doi" content="${versionDoi}"><meta name="citation_publication_date" content="2026-11-08"><meta name="citation_public_url" content="${siteUrl}">
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="preload" as="image" href="./assets/hotel-courtyard.jpg"><link rel="stylesheet" href="./styles.css">
 <script type="application/ld+json">${json(schema)}</script><script type="module" src="./app.mjs"></script>
 </head><body>

@@ -4,9 +4,8 @@ title: "Hotel Corporate Codes: a source-linked corporate-rate code dataset"
 message: "Cite the reviewed dataset using the exact version DOI below."
 doi: "10.5281/zenodo.24061854"
 authors:
-  - family-names: "Zhu"
-    given-names: "Long Quan"
-    orcid: "https://orcid.org/0009-0004-4540-8082"
+  - name: "iLang Inc."
+    website: "https://ilang.ai"
 license: MIT
 repository-code: "https://github.com/adsorgcn/hotel-corporate-codes"
 url: "https://hotelcorporatecodes.com"

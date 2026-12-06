@@ -56,9 +56,8 @@ def inspect(tag, expected_commit, hotels, groups, cars):
     require(metadata['license'] in ('MIT', 'mit', 'mit-license'), 'Unexpected dataset license')
     require(metadata.get('doi') is None, 'Do not pin future deposit metadata to an existing DOI')
     creators = metadata['creators']
-    require(len(creators) == 1 and creators[0]['name'] == 'Zhu, Long Quan' and
-            creators[0]['orcid'].removeprefix('https://orcid.org/') == '0009-0004-4540-8082',
-            'Creator or ORCID differs from the reviewed dataset identity')
+    require(creators == [{'name': 'iLang Inc.'}],
+            'Creator differs from the reviewed dataset identity')
     paper_links = [r for r in metadata['related_identifiers'] if r['identifier'].startswith('10.')]
     require(len(paper_links) >= 5 and all(r['relation'] in ('cites', 'references') for r in paper_links),
             'Review the paper references and their relation types')

@@ -24,6 +24,7 @@ The [official integration guide](https://help.zenodo.org/docs/github/enable-repo
 
    ```bash
    git fetch origin main --tags
+   # historical: the first archive (v1.1.0+doi.1) was checked with the creator it had then (Zhu, Long Quan); since 2026-12-06 the script expects iLang Inc., so this exact command now applies only to new candidates
    python scripts/check-archive-candidate.py --tag v1.1.0+doi.1 --expected-commit 8ee9e1ba4165d0f512382d4c393223b077d17523 --expected-hotels 290 --expected-groups 10 --expected-car-rentals 5
    ```
 
