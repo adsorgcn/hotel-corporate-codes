@@ -53,7 +53,17 @@ test('built project site has all records, correct DOI identity and only working 
       assert.ok(new URL('./' + match[1], siteUrl).pathname.startsWith('/hotel-corporate-codes/'));
     }
     assert.equal((await readdir(output)).includes('CNAME'), false);
+    assert.ok((await readFile(join(output, 'llms.txt'), 'utf8')).includes('::ILANG::v5.0'));
     assert.doesNotMatch(html, /http-equiv="refresh"|Marriott official|Independent reference/i);
+    assert.doesNotMatch(html.match(/<title>([^<]+)<\/title>/)[1], /[\u2013\u2014]/);
+    for (const hub of ['/marriott-corporate-codes', '/hilton-corporate-codes', '/ihg-corporate-codes', '/hyatt-corporate-codes', '/wyndham-codes', '/radisson-corporate-codes', '/best-western-codes', '/choice-hotels-codes', '/accor-codes', '/omni-corporate-codes', '/car-rental-codes']) {
+      assert.ok(html.includes(`href="https://hotelcorporatecodes.com${hub}"`), `Missing brand hub link ${hub}`);
+    }
+    assert.ok(html.includes('href="https://hotelcorporatecodes.com/codes/marriott-siemens"'));
+    assert.ok(html.includes('href="https://hotelcorporatecodes.com/codes/marriott-delta-air-lines"'));
+    const commercialChainLinks = [...html.matchAll(/<a\b[^>]*href="https:\/\/(?:www\.)?(?:marriott|hilton|ihg|hyatt|wyndhamhotels|radissonhotels|bestwestern|choicehotels|omnihotels|hertz|avis|sixt)\.com[^"]*"[^>]*>/g)].map(m => m[0]);
+    assert.ok(commercialChainLinks.length >= 290);
+    assert.ok(commercialChainLinks.every(tag => /\brel="[^"]*\bnofollow\b/.test(tag)), 'Commercial booking portals must carry rel=nofollow');
   } finally {
     assert.equal(dirname(resolve(output)), resolve(tmpdir()));
     assert.ok(basename(output).startsWith('hotel-pages-'));

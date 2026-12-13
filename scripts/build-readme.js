@@ -157,26 +157,49 @@ function idCheck(value) {
   }
 }
 
+const SITE_RECORD_OVERRIDES = {
+  'marriott:DLA': 'https://hotelcorporatecodes.com/codes/marriott-delta-air-lines'
+};
+
+function slugify(value) {
+  return String(value ?? '')
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, '')
+    .replace(/\s+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 80);
+}
+
 /** A `source` on the brand's own domain is official evidence; one on hotelcorporatecodes.com is the site's record page. */
 function officialSource(record) {
   return typeof record.source === 'string' && record.source.startsWith('https://') && !/https:\/\/(www\.)?hotelcorporatecodes\.com\//.test(record.source);
 }
 
-function source(record) {
-  if (officialSource(record)) return `[official ↗](${record.source})`;
-  if (typeof record.source === 'string' && record.source) return `[site ↗](${record.source})`;
-  return '';
+function siteRecordUrl(brandKey, record, brandRecords) {
+  const override = SITE_RECORD_OVERRIDES[`${brandKey}:${record.code}`];
+  if (override) return override;
+  const companySlug = slugify(record.company);
+  const first = brandRecords.find((other) => slugify(other.company) === companySlug);
+  const suffix = first && first.code !== record.code ? `-${slugify(record.code)}` : '';
+  return `https://hotelcorporatecodes.com/codes/${brandKey}-${companySlug}${suffix}`;
 }
 
-function row(record) {
+function source(brandKey, record, brandRecords) {
+  if (officialSource(record)) return `[official ↗](${record.source})`;
+  if (typeof record.source === 'string' && record.source) return `[site ↗](${record.source})`;
+  return `[guide ↗](${siteRecordUrl(brandKey, record, brandRecords)})`;
+}
+
+function row(brandKey, record, brandRecords) {
   const code = record.discount === null || record.discount === undefined
     ? `\`${cell(record.code)}\``
     : `**\`${cell(record.code)}\`**`;
-  return `| ${code} | ${cell(record.company)} | ${cell(record.discount)} | ${cell(record.region)} | ${idCheck(record.idRequired)} | ${source(record)} |`;
+  return `| ${code} | ${cell(record.company)} | ${cell(record.discount)} | ${cell(record.region)} | ${idCheck(record.idRequired)} | ${source(brandKey, record, brandRecords)} |`;
 }
 
-function table(records) {
-  return [TABLE_HEADER, ...records.map(row)].join('\n');
+function table(brandKey, records, allBrandRecords) {
+  return [TABLE_HEADER, ...records.map((record) => row(brandKey, record, allBrandRecords))].join('\n');
 }
 
 function orderedRecords(key) {
@@ -210,6 +233,7 @@ function anchor(s) {
 }
 
 function section(s) {
+  const allBrandRecords = codes.getBrand(s.key);
   const rows = orderedRecords(s.key);
   const out = [
     `### ${s.program} (${plural(rows.length, 'code', 'codes')})`,
@@ -221,7 +245,7 @@ function section(s) {
     '<details>',
     `<summary>${rows.length === 1 ? 'Show the code' : `Show all ${rows.length} ${s.brand} codes`}</summary>`,
     '',
-    table(rows),
+    table(s.key, rows, allBrandRecords),
     '',
     '</details>'
   ];

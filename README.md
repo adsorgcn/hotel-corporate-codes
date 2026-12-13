@@ -160,69 +160,69 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| **`SIE`** | Siemens | 15-22% | Global | ✅ Rarely |  |
-| **`IBM`** | IBM | 10-18% | Global | ⚠️ Sometimes |  |
-| **`ACC`** | Accenture | 12-20% | NA+EU | ✅ Rarely |  |
-| **`DEL`** | Dell | 10-15% | Global | ⚠️ Sometimes |  |
-| **`DTC`** | Deloitte | 10-18% | Global | ⚠️ Sometimes |  |
-| **`EYC`** | Ernst & Young | 10-18% | Global | ⚠️ Sometimes |  |
-| **`GEE`** | General Electric | 12-18% | Global | ✅ Rarely |  |
-| **`GGL`** | Google | 10-18% | Global | ⚠️ Sometimes |  |
-| **`APL`** | Apple | 10-15% | Global | ⚠️ Sometimes |  |
-| **`APC`** | Apple (alt) | 10-15% | Global | ⚠️ Sometimes |  |
-| **`MCO`** | Microsoft | 10-18% | Global | ⚠️ Sometimes |  |
-| **`ORA`** | Oracle | 10-15% | Global | ⚠️ Sometimes |  |
-| **`SAP`** | SAP | 12-18% | EU+NA | ✅ Rarely |  |
-| **`CIS`** | Cisco | 10-15% | Global | ⚠️ Sometimes |  |
-| **`HPQ`** | HP | 10-15% | Global | ⚠️ Sometimes |  |
-| **`IBS`** | Intel | 10-15% | Global | ⚠️ Sometimes |  |
-| **`ATT`** | AT&T | 10-15% | NA | ⚠️ Sometimes |  |
-| **`FSF`** | Facebook/Meta | 10-15% | Global | ⚠️ Sometimes |  |
-| **`QUA`** | Qualcomm | 10-15% | NA | ✅ Rarely |  |
-| **`BOA`** | Bank of America | 10-15% | NA | ⚠️ Sometimes |  |
-| **`JPM`** | JP Morgan Chase | 10-18% | Global | ⚠️ Sometimes |  |
-| **`CIT`** | Citigroup | 10-15% | Global | ⚠️ Sometimes |  |
-| **`HSB`** | HSBC | 10-15% | Global | ⚠️ Sometimes |  |
-| **`UBS`** | UBS | 10-15% | Global | ⚠️ Sometimes |  |
-| **`AMX`** | American Express | 10-15% | Global | ⚠️ Sometimes |  |
-| **`MOS`** | Morgan Stanley | 10-15% | Global | ⚠️ Sometimes |  |
-| **`DBK`** | Deutsche Bank | 10-15% | EU+NA | ⚠️ Sometimes |  |
-| **`VSA`** | VISA | 10-15% | Global | ⚠️ Sometimes |  |
-| **`PRU`** | Prudential | 10-15% | NA | ⚠️ Sometimes |  |
-| **`PEP`** | PepsiCo | 10-15% | NA | ✅ Rarely |  |
-| **`COK`** | Coca-Cola | 10-15% | Global | ✅ Rarely |  |
-| **`PAG`** | Procter & Gamble | 10-16% | Global | ⚠️ Sometimes |  |
-| **`NKE`** | Nike | 10-15% | NA | ✅ Rarely |  |
-| **`DIS`** | Disney | 10-15% | NA | ⚠️ Sometimes |  |
-| **`GAP`** | GAP Inc | 10-15% | NA | ✅ Rarely |  |
-| **`MCD`** | McDonald's | 10-15% | NA | ✅ Rarely |  |
-| **`JOH`** | Johnson & Johnson | 10-15% | Global | ⚠️ Sometimes |  |
-| **`PFZ`** | Pfizer | 10-15% | Global | ⚠️ Sometimes |  |
-| **`MMM`** | 3M | 10-15% | Global | ✅ Rarely |  |
-| **`SHL`** | Shell | 10-15% | Global | ⚠️ Sometimes |  |
-| **`PHI`** | Philips | 10-15% | EU+NA | ✅ Rarely |  |
-| **`TSN`** | ThyssenKrupp | 10-15% | EU | ✅ Rarely |  |
-| **`MLM`** | Bayer | 10-15% | EU+NA | ✅ Rarely |  |
-| **`WEL`** | Wells Fargo | 10-15% | NA | ⚠️ Sometimes |  |
-| **`FDS`** | Macy's | 10-15% | NA | ✅ Rarely |  |
-| **`PCW`** | PwC | 10-15% | Global | ⚠️ Sometimes |  |
-| **`SON`** | Sony | 10-15% | Global | ⚠️ Sometimes |  |
-| **`TOS`** | Toshiba | 10-15% | Asia | ✅ Rarely |  |
-| **`TOY`** | Toyota | 10-15% | Global | ⚠️ Sometimes |  |
-| **`FRD`** | Ford | 10-15% | NA | ⚠️ Sometimes |  |
-| **`NIS`** | Nissan | 10-15% | Global | ⚠️ Sometimes |  |
-| **`GMC`** | General Motors | 10-15% | NA | ⚠️ Sometimes |  |
-| **`DCX`** | DaimlerChrysler | 10-15% | EU+NA | ⚠️ Sometimes |  |
-| **`DLA`** | Delta Airlines | 10-15% | NA | ⚠️ Sometimes |  |
-| **`UAL`** | United Airlines | 10-15% | NA | ⚠️ Sometimes |  |
-| **`LHS`** | Lufthansa M&M Elite | 10-15% | EU | ⚠️ Sometimes |  |
-| **`FED`** | FedEx | 10-15% | Global | ⚠️ Sometimes |  |
-| **`A7A`** | Alibaba | 10-20% | Asia | ⚠️ Sometimes |  |
-| **`MEB`** | eBreaks Weekend | 20% weekends | NA only | ✅ No |  |
-| **`OXD`** | Student (Enactus) | ¥400/night | China select | ✅ No |  |
-| **`LPR`** | Local Promo Rate | Varies | Varies | ✅ No |  |
-| **`AAA`** | AAA | 5-15% | NA | AAA card |  |
-| **`GOV`** | US Government | Per diem | US | Govt ID |  |
+| **`SIE`** | Siemens | 15-22% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-siemens) |
+| **`IBM`** | IBM | 10-18% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-ibm) |
+| **`ACC`** | Accenture | 12-20% | NA+EU | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-accenture) |
+| **`DEL`** | Dell | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-dell) |
+| **`DTC`** | Deloitte | 10-18% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-deloitte) |
+| **`EYC`** | Ernst & Young | 10-18% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-ernst-young) |
+| **`GEE`** | General Electric | 12-18% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-general-electric) |
+| **`GGL`** | Google | 10-18% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-google) |
+| **`APL`** | Apple | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-apple) |
+| **`APC`** | Apple (alt) | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-apple-alt) |
+| **`MCO`** | Microsoft | 10-18% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-microsoft) |
+| **`ORA`** | Oracle | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-oracle) |
+| **`SAP`** | SAP | 12-18% | EU+NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-sap) |
+| **`CIS`** | Cisco | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-cisco) |
+| **`HPQ`** | HP | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-hp) |
+| **`IBS`** | Intel | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-intel) |
+| **`ATT`** | AT&T | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-att) |
+| **`FSF`** | Facebook/Meta | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-facebookmeta) |
+| **`QUA`** | Qualcomm | 10-15% | NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-qualcomm) |
+| **`BOA`** | Bank of America | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-bank-of-america) |
+| **`JPM`** | JP Morgan Chase | 10-18% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-jp-morgan-chase) |
+| **`CIT`** | Citigroup | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-citigroup) |
+| **`HSB`** | HSBC | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-hsbc) |
+| **`UBS`** | UBS | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-ubs) |
+| **`AMX`** | American Express | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-american-express) |
+| **`MOS`** | Morgan Stanley | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-morgan-stanley) |
+| **`DBK`** | Deutsche Bank | 10-15% | EU+NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-deutsche-bank) |
+| **`VSA`** | VISA | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-visa) |
+| **`PRU`** | Prudential | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-prudential) |
+| **`PEP`** | PepsiCo | 10-15% | NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-pepsico) |
+| **`COK`** | Coca-Cola | 10-15% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-coca-cola) |
+| **`PAG`** | Procter & Gamble | 10-16% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-procter-gamble) |
+| **`NKE`** | Nike | 10-15% | NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-nike) |
+| **`DIS`** | Disney | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-disney) |
+| **`GAP`** | GAP Inc | 10-15% | NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-gap-inc) |
+| **`MCD`** | McDonald's | 10-15% | NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-mcdonalds) |
+| **`JOH`** | Johnson & Johnson | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-johnson-johnson) |
+| **`PFZ`** | Pfizer | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-pfizer) |
+| **`MMM`** | 3M | 10-15% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-3m) |
+| **`SHL`** | Shell | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-shell) |
+| **`PHI`** | Philips | 10-15% | EU+NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-philips) |
+| **`TSN`** | ThyssenKrupp | 10-15% | EU | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-thyssenkrupp) |
+| **`MLM`** | Bayer | 10-15% | EU+NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-bayer) |
+| **`WEL`** | Wells Fargo | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-wells-fargo) |
+| **`FDS`** | Macy's | 10-15% | NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-macys) |
+| **`PCW`** | PwC | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-pwc) |
+| **`SON`** | Sony | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-sony) |
+| **`TOS`** | Toshiba | 10-15% | Asia | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-toshiba) |
+| **`TOY`** | Toyota | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-toyota) |
+| **`FRD`** | Ford | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-ford) |
+| **`NIS`** | Nissan | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-nissan) |
+| **`GMC`** | General Motors | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-general-motors) |
+| **`DCX`** | DaimlerChrysler | 10-15% | EU+NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-daimlerchrysler) |
+| **`DLA`** | Delta Airlines | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-delta-air-lines) |
+| **`UAL`** | United Airlines | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-united-airlines) |
+| **`LHS`** | Lufthansa M&M Elite | 10-15% | EU | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-lufthansa-mm-elite) |
+| **`FED`** | FedEx | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-fedex) |
+| **`A7A`** | Alibaba | 10-20% | Asia | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-alibaba) |
+| **`MEB`** | eBreaks Weekend | 20% weekends | NA only | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-ebreaks-weekend) |
+| **`OXD`** | Student (Enactus) | ¥400/night | China select | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-student-enactus) |
+| **`LPR`** | Local Promo Rate | Varies | Varies | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-local-promo-rate) |
+| **`AAA`** | AAA | 5-15% | NA | AAA card | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-aaa) |
+| **`GOV`** | US Government | Per diem | US | Govt ID | [guide ↗](https://hotelcorporatecodes.com/codes/marriott-us-government) |
 | `ATK` | A.T. Kearney | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-at-kearney) |
 | `AET` | Aetna | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-aetna) |
 | `AIG` | AIG | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/marriott-aig) |
@@ -301,25 +301,25 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| **`302844100`** | Siemens T1 | 10-15% | Global | ✅ No |  |
-| **`N0079268`** | Siemens Premium | 12-18% | Global | ✅ No |  |
-| **`D323009803`** | Siemens Intl | 10-15% | International | ✅ No |  |
-| **`0041604`** | MVP | 15-20% | Global | ⚠️ May ask |  |
-| **`N0001231`** | FedEx | 10% | Global | ⚠️ Sometimes |  |
-| **`0560054725`** | Team USA | 10-15% | US | ✅ No |  |
-| **`N9880578`** | Blackstone | 12-18% | US | ✅ Rarely |  |
-| **`0901452`** | IBM (US) | 10-15% | US | ⚠️ Sometimes |  |
-| **`001368083`** | IBM (Intl) | 10-15% | International | ⚠️ Sometimes |  |
-| **`9122532`** | HP | 10-15% | Global | ⚠️ Sometimes |  |
-| **`0001398`** | GE | 10-15% | Global | ⚠️ Sometimes |  |
-| **`0072799100`** | GE (alt) | 10-15% | Global | ⚠️ Sometimes |  |
-| **`402371223`** | Akzo Nobel | 10-15% | Global | ✅ Rarely |  |
-| **`355019365`** | Volvo | 10-15% | Global | ✅ Rarely |  |
-| **`10850857`** | Accenture | 10-18% | Global | ⚠️ Sometimes |  |
-| **`0002544270`** | Oracle | 10-15% | Global | ⚠️ Sometimes |  |
-| **`8122`** | Ford | 10-15% | NA | ⚠️ Sometimes |  |
-| **`N0710081`** | Bank of America | 10-15% | NA | ⚠️ Sometimes |  |
-| **`AAA`** | AAA | 5-15% | NA | AAA card |  |
+| **`302844100`** | Siemens T1 | 10-15% | Global | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-siemens-t1) |
+| **`N0079268`** | Siemens Premium | 12-18% | Global | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-siemens-premium) |
+| **`D323009803`** | Siemens Intl | 10-15% | International | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-siemens-intl) |
+| **`0041604`** | MVP | 15-20% | Global | ⚠️ May ask | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-mvp) |
+| **`N0001231`** | FedEx | 10% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-fedex) |
+| **`0560054725`** | Team USA | 10-15% | US | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-team-usa) |
+| **`N9880578`** | Blackstone | 12-18% | US | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-blackstone) |
+| **`0901452`** | IBM (US) | 10-15% | US | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-ibm-us) |
+| **`001368083`** | IBM (Intl) | 10-15% | International | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-ibm-intl) |
+| **`9122532`** | HP | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-hp) |
+| **`0001398`** | GE | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-ge) |
+| **`0072799100`** | GE (alt) | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-ge-alt) |
+| **`402371223`** | Akzo Nobel | 10-15% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-akzo-nobel) |
+| **`355019365`** | Volvo | 10-15% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-volvo) |
+| **`10850857`** | Accenture | 10-18% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-accenture) |
+| **`0002544270`** | Oracle | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-oracle) |
+| **`8122`** | Ford | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-ford) |
+| **`N0710081`** | Bank of America | 10-15% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-bank-of-america) |
+| **`AAA`** | AAA | 5-15% | NA | AAA card | [guide ↗](https://hotelcorporatecodes.com/codes/hilton-aaa) |
 | `N0001542` | 3M | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-3m) |
 | `N0156333` | Accenture (alt) | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-accenture-alt) |
 | `N0000046` | AT&T | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hilton-att) |
@@ -366,30 +366,30 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| **`104256`** | Siemens | 10-15% | Global | ✅ No |  |
-| **`000243132`** | IBM | 8-15% | Global | ⚠️ Sometimes |  |
-| **`100119498`** | Deloitte | 10-15% | Global | ⚠️ Sometimes |  |
-| **`000102806`** | GE | 8-12% | Global | ✅ Rarely |  |
-| **`000103772`** | Ford | 8-12% | NA | ⚠️ Sometimes |  |
-| **`954410926`** | Cisco | 8-12% | Global | ⚠️ Sometimes |  |
-| **`100183394`** | Oracle | 8-12% | Global | ⚠️ Sometimes |  |
-| **`101672`** | 3M | 8-12% | Global | ✅ Rarely |  |
-| **`100857558`** | Microsoft | 8-15% | Global | ⚠️ Sometimes |  |
-| **`954284898`** | Dell | 8-12% | Global | ⚠️ Sometimes |  |
-| **`293512`** | Walmart | 8-10% | NA | ⚠️ Sometimes |  |
-| **`100211707`** | Lenovo | 8-12% | Global | ✅ Rarely |  |
-| **`150711`** | AT&T | 8-12% | NA | ⚠️ Sometimes |  |
-| **`888400`** | Target | 8-10% | NA | ⚠️ Sometimes |  |
-| **`000109207`** | FedEx | 8-12% | Global | ⚠️ Sometimes |  |
-| **`109568`** | Bank of America | 8-12% | NA | ⚠️ Sometimes |  |
-| **`100371240`** | Honda | 8-10% | Global | ✅ Rarely |  |
-| **`954409548`** | Toyota | 8-10% | Global | ✅ Rarely |  |
-| **`108146`** | UPS | 8-10% | NA | ⚠️ Sometimes |  |
-| **`128813`** | Coca-Cola | 8-12% | Global | ✅ Rarely |  |
-| **`953100013`** | Philips | 8-12% | EU+NA | ✅ Rarely |  |
-| **`128554`** | Motorola | 8-10% | NA | ✅ Rarely |  |
-| **`787158528`** | Perkopolis | Varies | NA | ✅ No |  |
-| **`AAA`** | AAA | 5-10% | NA | AAA card |  |
+| **`104256`** | Siemens | 10-15% | Global | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-siemens) |
+| **`000243132`** | IBM | 8-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-ibm) |
+| **`100119498`** | Deloitte | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-deloitte) |
+| **`000102806`** | GE | 8-12% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-ge) |
+| **`000103772`** | Ford | 8-12% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-ford) |
+| **`954410926`** | Cisco | 8-12% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-cisco) |
+| **`100183394`** | Oracle | 8-12% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-oracle) |
+| **`101672`** | 3M | 8-12% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-3m) |
+| **`100857558`** | Microsoft | 8-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-microsoft) |
+| **`954284898`** | Dell | 8-12% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-dell) |
+| **`293512`** | Walmart | 8-10% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-walmart) |
+| **`100211707`** | Lenovo | 8-12% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-lenovo) |
+| **`150711`** | AT&T | 8-12% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-att) |
+| **`888400`** | Target | 8-10% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-target) |
+| **`000109207`** | FedEx | 8-12% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-fedex) |
+| **`109568`** | Bank of America | 8-12% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-bank-of-america) |
+| **`100371240`** | Honda | 8-10% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-honda) |
+| **`954409548`** | Toyota | 8-10% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-toyota) |
+| **`108146`** | UPS | 8-10% | NA | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-ups) |
+| **`128813`** | Coca-Cola | 8-12% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-coca-cola) |
+| **`953100013`** | Philips | 8-12% | EU+NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-philips) |
+| **`128554`** | Motorola | 8-10% | NA | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-motorola) |
+| **`787158528`** | Perkopolis | Varies | NA | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-perkopolis) |
+| **`AAA`** | AAA | 5-10% | NA | AAA card | [guide ↗](https://hotelcorporatecodes.com/codes/ihg-aaa) |
 | **`954984999`** | Global E | Varies (Global E corporate rate) | US | - | [official ↗](https://www.ihg.com/crowneplaza/hotels/pl/pl/atlanta/atlcp/hoteldetail/global-e) |
 | `100862437` | Ace Hardware | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/ihg-ace-hardware) |
 | `ASU` | Arizona State University | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/ihg-arizona-state-university) |
@@ -409,15 +409,15 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| **`16605`** | Siemens | 10-15% | Global | ✅ No |  |
-| **`13717`** | IBM | 8-15% | Global | ⚠️ Sometimes |  |
-| **`NC95864`** | Accenture | 10-15% | Global | ✅ Rarely |  |
-| **`NC16700`** | GE | 10-15% | Global | ⚠️ Sometimes |  |
-| **`12624`** | Credit Suisse | 10-15% | Global | ⚠️ Sometimes |  |
-| **`90010`** | Oracle | 10-15% | Global | ⚠️ Sometimes |  |
-| **`60155`** | Samsung | 10-15% | Global | ⚠️ Sometimes |  |
-| **`69333`** | US Government | Per diem | US | ❌ Required |  |
-| **`AAA`** | AAA | 5-10% | NA | AAA card |  |
+| **`16605`** | Siemens | 10-15% | Global | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-siemens) |
+| **`13717`** | IBM | 8-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-ibm) |
+| **`NC95864`** | Accenture | 10-15% | Global | ✅ Rarely | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-accenture) |
+| **`NC16700`** | GE | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-ge) |
+| **`12624`** | Credit Suisse | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-credit-suisse) |
+| **`90010`** | Oracle | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-oracle) |
+| **`60155`** | Samsung | 10-15% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-samsung) |
+| **`69333`** | US Government | Per diem | US | ❌ Required | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-us-government) |
+| **`AAA`** | AAA | 5-10% | NA | AAA card | [guide ↗](https://hotelcorporatecodes.com/codes/hyatt-aaa) |
 | `15985` | AAA (alt 2) | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aaa-alt-2) |
 | `17500` | AAA (alt) | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aaa-alt) |
 | `27450` | AON | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/hyatt-aon) |
@@ -441,9 +441,9 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| **`8000003449`** | Siemens | 10-15% | Global | ✅ No |  |
-| **`1000012142`** | IBM | 8-12% | Global | ⚠️ Sometimes |  |
-| **`AAA`** | AAA | 5-10% | NA | AAA card |  |
+| **`8000003449`** | Siemens | 10-15% | Global | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/wyndham-siemens) |
+| **`1000012142`** | IBM | 8-12% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/wyndham-ibm) |
+| **`AAA`** | AAA | 5-10% | NA | AAA card | [guide ↗](https://hotelcorporatecodes.com/codes/wyndham-aaa) |
 | **`8000000082`** | Access Development | Up to 20% off Standard Rate | US | Membership proof at check-in | [official ↗](https://www.wyndhamhotels.com/hotel-deals/access) |
 | **`1000089912`** | OfferFit | 20% off Best Available Rate | US | OfferFit employees | [official ↗](https://www.wyndhamhotels.com/hotel-deals/offerfit-friends-and-family) |
 | **`8000002970`** | Passport Unlimited | Up to 20% off Standard Rate | US | Membership proof at check-in | [official ↗](https://www.wyndhamhotels.com/hotel-deals/passport) |
@@ -515,8 +515,8 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| **`01261720`** | Siemens | 10-15% | Global | ✅ No |  |
-| **`AAA`** | AAA | 5-10% | NA | AAA card |  |
+| **`01261720`** | Siemens | 10-15% | Global | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/bestwestern-siemens) |
+| **`AAA`** | AAA | 5-10% | NA | AAA card | [guide ↗](https://hotelcorporatecodes.com/codes/bestwestern-aaa) |
 | `1333080` | Accenture | - | Global | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-accenture) |
 | `1402540` | Bank of America | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-bank-of-america) |
 | `1476170` | Best Business Worldwide | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/bestwestern-best-business-worldwide) |
@@ -540,8 +540,8 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| **`00058650`** | Siemens | 10-12% | Global | ✅ No |  |
-| **`AAA`** | AAA | 5-10% | NA | AAA card |  |
+| **`00058650`** | Siemens | 10-12% | Global | ✅ No | [guide ↗](https://hotelcorporatecodes.com/codes/choice-siemens) |
+| **`AAA`** | AAA | 5-10% | NA | AAA card | [guide ↗](https://hotelcorporatecodes.com/codes/choice-aaa) |
 | `845160` | ABN | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/choice-abn) |
 | `00845160` | Allied Business Network | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/choice-allied-business-network) |
 | `76514` | Harvard | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/choice-harvard) |
@@ -560,7 +560,7 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
-| **`CORP091`** | Various | 10-20% | Global | ⚠️ Sometimes |  |
+| **`CORP091`** | Various | 10-20% | Global | ⚠️ Sometimes | [guide ↗](https://hotelcorporatecodes.com/codes/accor-various) |
 
 </details>
 
