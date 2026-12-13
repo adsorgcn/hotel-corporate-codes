@@ -55,7 +55,14 @@ test('built project site has all records, correct DOI identity and only working 
     assert.equal((await readdir(output)).includes('CNAME'), false);
     assert.ok((await readFile(join(output, 'llms.txt'), 'utf8')).includes('::ILANG::v5.0'));
     assert.doesNotMatch(html, /http-equiv="refresh"|Marriott official|Independent reference/i);
-    assert.doesNotMatch(html.match(/<title>([^<]+)<\/title>/)[1], /[\u2013\u2014]/);
+    const decodedTitle = html.match(/<title>([^<]+)<\/title>/)[1].replace(/&amp;/g, '&');
+    assert.doesNotMatch(decodedTitle, /[\u2013\u2014]/);
+    assert.ok(decodedTitle.length >= 35 && decodedTitle.length <= 60, `Title length ${decodedTitle.length}: ${decodedTitle}`);
+    const decodedDesc = html.match(/<meta name="description" content="([^"]+)"/)[1].replace(/&amp;/g, '&');
+    assert.ok(decodedDesc.length >= 120 && decodedDesc.length <= 160, `Description length ${decodedDesc.length}: ${decodedDesc}`);
+    assert.ok(html.includes('<meta name="robots" content="index,follow,max-image-preview:large">'));
+    assert.ok((await readFile(join(output, 'sitemap.xml'), 'utf8')).includes(`<loc>${siteUrl}</loc>`));
+    assert.ok((await readFile(join(output, 'robots.txt'), 'utf8')).includes(`Sitemap: ${siteUrl}sitemap.xml`));
     for (const hub of ['/marriott-corporate-codes', '/hilton-corporate-codes', '/ihg-corporate-codes', '/hyatt-corporate-codes', '/wyndham-codes', '/radisson-corporate-codes', '/best-western-codes', '/choice-hotels-codes', '/accor-codes', '/omni-corporate-codes', '/car-rental-codes']) {
       assert.ok(html.includes(`href="https://hotelcorporatecodes.com${hub}"`), `Missing brand hub link ${hub}`);
     }

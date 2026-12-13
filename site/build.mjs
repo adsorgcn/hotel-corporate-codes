@@ -144,8 +144,9 @@ export async function build(output = join(root, '_site')) {
   };
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Corporate Hotel Rate Fence Dataset &amp; Open JSON Schema (${hotels} Records, Zenodo DOI)</title>
-<meta name="description" content="Open MIT-licensed JSON dataset and rate-fence benchmark covering ${hotels} corporate hotel rate records across ${hotelBrands.length} hotel groups, with MCP endpoints, Zenodo DOI archive, and booking field mappings.">
+<title>Hotel Rate Fence Dataset &amp; Open JSON Schema (${hotels} Records)</title>
+<meta name="description" content="Open MIT JSON dataset and rate-fence benchmark of ${hotels} hotel corporate rate records across ${hotelBrands.length} hotel groups, with MCP APIs, Zenodo DOI, and field paths.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="${siteUrl}"><meta name="theme-color" content="#853e47">
 <meta property="og:type" content="website"><meta property="og:title" content="Corporate Hotel Rate Fence Dataset &amp; Open JSON Schema"><meta property="og:description" content="Machine-readable JSON dataset, rate-fence benchmark matrix, and Zenodo DOI archive across ${hotelBrands.length} hotel groups."><meta property="og:url" content="${siteUrl}"><meta property="og:image" content="${siteUrl}assets/hotel-courtyard.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="${escape(zenodo.title)}"><meta name="citation_author" content="iLang Inc."><meta name="citation_doi" content="${versionDoi}"><meta name="citation_publication_date" content="2026-11-08"><meta name="citation_public_url" content="${siteUrl}">
