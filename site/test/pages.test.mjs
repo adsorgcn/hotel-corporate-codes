@@ -8,7 +8,7 @@ import { selectRecords, pageRecords, normalize } from '../directory.mjs';
 
 test('search matches company, brand and complete string codes without losing leading zeroes', async () => {
   const { records } = await loadData();
-  assert.equal(records.filter(record => record.kind === 'hotel').length, 290);
+  assert.equal(records.filter(record => record.kind === 'hotel').length, 292);
   assert.equal(records.filter(record => record.kind === 'rental').length, 5);
   const ibm = selectRecords(records, { query: 'IBM', brand: 'marriott' });
   assert.equal(ibm.length, 1);
@@ -27,9 +27,9 @@ test('built project site has all records, correct DOI identity and only working 
   const output = await mkdtemp(join(tmpdir(), 'hotel-pages-'));
   try {
     const result = await build(output);
-    assert.equal(result.hotelRecords, 290);
+    assert.equal(result.hotelRecords, 292);
     const html = await readFile(join(output, 'index.html'), 'utf8');
-    assert.equal((html.match(/data-record="/g) || []).length, 295);
+    assert.equal((html.match(/data-record="/g) || []).length, 297);
     assert.ok(html.includes(`rel="canonical" href="${siteUrl}"`));
     const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
     const reviewedDoi = '10.5281/zenodo.24061854';
@@ -42,7 +42,7 @@ test('built project site has all records, correct DOI identity and only working 
     assert.equal(metadata.versionDoi, reviewedDoi);
     assert.equal(metadata.conceptDoi, '10.5281/zenodo.24061853');
     assert.equal(metadata.sourceCommit, result.sourceCommit);
-    assert.equal(metadata.hotelRecords, 290);
+    assert.equal(metadata.hotelRecords, 292);
     assert.equal(metadata.rentalRecords, 5);
     assert.equal(schema.citation.length, 5);
     assert.equal(schema.distribution.length, 11);
@@ -69,7 +69,7 @@ test('built project site has all records, correct DOI identity and only working 
     assert.ok(html.includes('href="https://hotelcorporatecodes.com/codes/marriott-siemens"'));
     assert.ok(html.includes('href="https://hotelcorporatecodes.com/codes/marriott-delta-air-lines"'));
     const commercialChainLinks = [...html.matchAll(/<a\b[^>]*href="https:\/\/(?:www\.)?(?:marriott|hilton|ihg|hyatt|wyndhamhotels|radissonhotels|bestwestern|choicehotels|omnihotels|hertz|avis|sixt)\.com[^"]*"[^>]*>/g)].map(m => m[0]);
-    assert.ok(commercialChainLinks.length >= 290);
+    assert.ok(commercialChainLinks.length >= 292);
     assert.ok(commercialChainLinks.every(tag => /\brel="[^"]*\bnofollow\b/.test(tag)), 'Commercial booking portals must carry rel=nofollow');
   } finally {
     assert.equal(dirname(resolve(output)), resolve(tmpdir()));

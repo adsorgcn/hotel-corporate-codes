@@ -47,10 +47,10 @@
 
 <table align="center">
   <tr>
-    <td align="center"><h3>290</h3><sub>hotel codes</sub></td>
+    <td align="center"><h3>292</h3><sub>hotel codes</sub></td>
     <td align="center"><h3>10</h3><sub>hotel groups</sub></td>
-    <td align="center"><h3>127</h3><sub>reported ranges</sub></td>
-    <td align="center"><h3>4</h3><sub>official sources</sub></td>
+    <td align="center"><h3>129</h3><sub>reported ranges</sub></td>
+    <td align="center"><h3>6</h3><sub>official sources</sub></td>
     <td align="center"><h3>5</h3><sub>car-rental deals</sub></td>
   </tr>
 </table>
@@ -142,7 +142,7 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 | [Hilton Honors](#hilton-honors-51-codes) | **51** | 19 | [hilton.com](https://www.hilton.com) -> Special rates -> Corporate Account | [Hilton Guide ↗](https://hotelcorporatecodes.com/hilton-corporate-codes) |
 | [IHG One Rewards](#ihg-one-rewards-29-codes) | **29** | 25 | [ihg.com](https://www.ihg.com) -> Rate Preference -> Corporate Special Rate -> Corporate ID | [IHG Guide ↗](https://hotelcorporatecodes.com/ihg-corporate-codes) |
 | [World of Hyatt](#world-of-hyatt-18-codes) | **18** | 9 | [hyatt.com](https://www.hyatt.com) -> Special Rates -> Corporate or Group Code | [Hyatt Guide ↗](https://hotelcorporatecodes.com/hyatt-corporate-codes) |
-| [Wyndham Rewards](#wyndham-rewards-16-codes) | **16** | 6 | [wyndhamhotels.com](https://www.wyndhamhotels.com) -> Special Rates -> Corporate Code | [Wyndham Guide ↗](https://hotelcorporatecodes.com/wyndham-codes) |
+| [Wyndham Rewards](#wyndham-rewards-18-codes) | **18** | 8 | [wyndhamhotels.com](https://www.wyndhamhotels.com) -> Special Rates -> Corporate Code | [Wyndham Guide ↗](https://hotelcorporatecodes.com/wyndham-codes) |
 | [Radisson Rewards](#radisson-rewards-30-codes) | **30** | 0 | [radissonhotels.com](https://www.radissonhotels.com) -> Special Rates -> Corporate account ID | [Radisson Guide ↗](https://hotelcorporatecodes.com/radisson-corporate-codes) |
 | [Best Western Rewards](#best-western-rewards-11-codes) | **11** | 2 | [bestwestern.com](https://www.bestwestern.com) -> Special Rates -> Corporate | [Best Western Guide ↗](https://hotelcorporatecodes.com/best-western-codes) |
 | [Choice Privileges](#choice-privileges-6-codes) | **6** | 2 | [choicehotels.com](https://www.choicehotels.com) -> Special Rate -> Special Rate/Corp ID | [Choice Hotels Guide ↗](https://hotelcorporatecodes.com/choice-hotels-codes) |
@@ -430,14 +430,14 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 
 </details>
 
-### Wyndham Rewards (16 codes)
+### Wyndham Rewards (18 codes)
 
 - **Booking field:** [wyndhamhotels.com](https://www.wyndhamhotels.com) -> Special Rates -> Corporate Code.
 - **Portfolio brands:** La Quinta, Days Inn, Super 8, Ramada, Wingate, Wyndham Garden, Microtel, Baymont, Hawthorn, Trademark Collection.
 - **Interactive directory & check-in FAQ:** [Wyndham Corporate Codes on HotelCorporateCodes.com ↗](https://hotelcorporatecodes.com/wyndham-codes)
 
 <details>
-<summary>Show all 16 Wyndham codes</summary>
+<summary>Show all 18 Wyndham codes</summary>
 
 | Code | Company | Discount | Region | ID check | Source |
 |:-----|:--------|:---------|:-------|:---------|:------:|
@@ -447,6 +447,8 @@ Ten hotel groups, one table each. Codes shown **bold** carry a reported discount
 | **`8000000082`** | Access Development | Up to 20% off Standard Rate | US | Membership proof at check-in | [official ↗](https://www.wyndhamhotels.com/hotel-deals/access) |
 | **`1000089912`** | OfferFit | 20% off Best Available Rate | US | OfferFit employees | [official ↗](https://www.wyndhamhotels.com/hotel-deals/offerfit-friends-and-family) |
 | **`8000002970`** | Passport Unlimited | Up to 20% off Standard Rate | US | Membership proof at check-in | [official ↗](https://www.wyndhamhotels.com/hotel-deals/passport) |
+| **`1000012794`** | Aya Healthcare | 18-22% off Standard Rate | US | Aya Healthcare membership | [official ↗](https://www.wyndhamhotels.com/hotel-deals/aya-healthcare-discount) |
+| **`1000057687`** | Windfall GPO | 12-22% off Standard Rate | US | Windfall GPO membership | [official ↗](https://www.wyndhamhotels.com/hotel-deals/windfall-discount) |
 | `8000000066` | ABN | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-abn) |
 | `1000007598` | AIChE | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-aiche) |
 | `1000010014` | ASCP | - | NA | - | [site ↗](https://hotelcorporatecodes.com/codes/wyndham-ascp) |

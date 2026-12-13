@@ -155,5 +155,25 @@
     "note": "Participating Wyndham hotels, subject to availability and blackout dates; book through the offer page or reservation line, not combinable with other offers.",
     "verified": "2026-09",
     "source": "https://www.wyndhamhotels.com/hotel-deals/passport"
+  },
+  {
+    "code": "1000012794",
+    "company": "Aya Healthcare",
+    "discount": "18-22% off Standard Rate",
+    "region": "US",
+    "idRequired": "Aya Healthcare membership",
+    "note": "Participating Wyndham hotels in the U.S. (excluding Wyndham Alltra); book via wyndhamhotels.com, the Wyndham app or 1-800-407-9832 with corporate code 1000012794.",
+    "verified": "2026-11",
+    "source": "https://www.wyndhamhotels.com/hotel-deals/aya-healthcare-discount"
+  },
+  {
+    "code": "1000057687",
+    "company": "Windfall GPO",
+    "discount": "12-22% off Standard Rate",
+    "region": "US",
+    "idRequired": "Windfall GPO membership",
+    "note": "Participating Wyndham hotels (excluding Wyndham Alltra): 12% off 1-4 nights, 18% off 5-13 nights, 22% off 14+ nights via wyndhamhotels.com, the Wyndham app or 800-407-9832.",
+    "verified": "2026-11",
+    "source": "https://www.wyndhamhotels.com/hotel-deals/windfall-discount"
   }
 ]
